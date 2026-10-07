@@ -27,6 +27,7 @@ tags:
 
 ## Anthony Metivier Articles
 
+- [The Magnetic Memory Method Dictionary of Mnemonics](https://www.magneticmemorymethod.com/mnemonics-dictionary/)
 - [How Memory Works: A Guide Anyone Can Understand](https://www.magneticmemorymethod.com/how-memory-works/)
 - [How to Memorize Paragraphs, Sentences, and Passages Fast](https://www.magneticmemorymethod.com/how-to-memorize-a-paragraph/)
 - [How to Memorize Vocabulary](https://www.magneticmemorymethod.com/how-to-memorize-vocabulary/)

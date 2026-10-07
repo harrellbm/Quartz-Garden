@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-03-25
-modified: 2026-07-08T09:19:53.456-07:00
+modified: 2026-09-29T08:47:27.920-07:00
 tags:
   - 🔗index
 ---
@@ -30,5 +30,11 @@ tags:
 - [Lutheran Society For Missiology](https://www.lsfm.global/our-journals/) | Journals on Lutheran Mission
 
 - [Assayer - The Assayer](http://theassayer.org/index.html) | Catalog of Free Books
+
+-
+
+- [Marble Original Language Dictionary](https://marble.bible/dictionary) | Bible Original Language Database
+
+- [PRDL | Early Modern Authors / Lutheran](https://www.prdl.org/authors.php?a_in=ALL\&era=Early%20Modern\&tradition=Lutheran) | Post-Reformation Digital Library
 
 -

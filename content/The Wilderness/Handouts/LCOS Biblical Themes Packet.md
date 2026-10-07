@@ -13,7 +13,7 @@ tags:
 
 # Temple: Where Heaven and Earth Meet
 
-![[Temple 1.svg]]
+![[The Library/Images/Temple 1.svg]]
 
 **Read Genesis 1-2.**\
 If you had to use one term for a location type, what do we call the place where God is present?
@@ -52,7 +52,7 @@ Heaven+Earth
 
 # Sabbath: Tabernacle of Time
 
-![[Sabbath.svg]]
+![[The Library/Images/Sabbath.svg]]
 
 בְּרֵאשִׁ֖ית -  בָּרָ֣א  אֱלֹהִ֑ים  -  אֵ֥ת  -  הַשָּׁמַ֖יִם וְאֵ֥ת הָאָֽרֶץ׃
 
@@ -101,7 +101,7 @@ NOTES
 
 # Image of God
 
-![[Image of God.svg]]
+![[The Library/Images/Image of God.svg]]
 
 Describe what the cosmos looks like and how it works. What is Earth’s place in the cosmos?
 
@@ -125,7 +125,7 @@ _Read Genesis 2:15._ What is humanity to do? Why is that significant to the them
 
 # Tree of Life
 
-![[Tree of Life.svg]]
+![[The Library/Images/Tree of Life.svg]]
 
 **Recap Image of God.**
 
@@ -159,7 +159,7 @@ NOTES
 
 # Exile: East of Eden
 
-![[Exile.svg]]
+![[The Library/Images/Exile.svg]]
 
 **Review Covenant concepts.**
 
@@ -190,7 +190,7 @@ NOTES
 
 # Water of Life
 
-![[Water of Life.svg]]
+![[The Library/Images/Water of Life.svg]]
 
 **View of Water**\
 What do we associate with water in our culture?
@@ -229,7 +229,7 @@ NOTES
 
 # Day of Yahweh
 
-![[Day of Yahweh.svg]]
+![[The Library/Images/Day of Yahweh.svg]]
 
 What are all of the different names for Day of Yahweh?
 

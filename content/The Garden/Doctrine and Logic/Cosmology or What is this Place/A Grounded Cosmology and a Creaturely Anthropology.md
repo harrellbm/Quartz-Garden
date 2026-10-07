@@ -64,18 +64,7 @@ Psalm 19 creation speaks of God, then move to how the law or God is good and val
 - Anti-change. Tend to hold onto the past and the good old days. “We have never done it that way” syndrome
 - Change as inherently good. Fast pace and relentless end up focusing on changing toward very overly specific and sometimes very short sighted objectives.
 
-## Two valid forms of change
-
-### [[Structure Preserving Transformation or Smooth Change or Unfolding]]
-
-![[Structure Preserving Transformation or Smooth Change or Unfolding]]
-
-### Radical or Disruptive change
-
-- Disruption by DeYmaz is a good example of a book that lays this kind of change out. Bolsinger, Canoeing the Mountains another example.
-- The idea with this type of change is that change gets rid of the old to make space for the new.
-- This is usually put in terms of life or death. Basically change or die. From Bolsinger
-- DeYmaz is a little less depressing and more uses the idea of disrupting a market as the kind of change he is after that the Gospel basically should come in and totally shake up an area by totally changing the name of the game.
+![[Smooth and Rough Change]]
 
 # Mechanistic [[Cosmology]] and the Death of Theological Wholeness
 

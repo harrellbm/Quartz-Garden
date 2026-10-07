@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-03-04
-modified: 2026-07-08T10:14:53.335-07:00
+modified: 2026-09-08T13:23:38.029-07:00
 tags:
   - 🟡Consideration
   - 🙂Agree
@@ -15,7 +15,7 @@ Related Notes:
 [Memorizing the Psalms](Memorizing%20the%20Psalms)\
 [[Memorizing the Lords Prayer]]
 [[Memorizing the Ten Commandments]]
-[Memory, the Things We Keep with Us](Memory,%20the%20Things%20We%20Keep%20with%20Us)\
+[Memory, the Things We Keep with Us](Memory,%20the%20Things%20We%20Keep%20with%20Us.md)\
 [Jack and the Magic Cellar](Jack%20and%20the%20Magic%20Cellar)
 
 Reference:
@@ -23,44 +23,15 @@ Reference:
 
 ---
 
-I began this project rather by accident. I have always been someone who has disliked memorization. In school it was boring and repetitive. Not to mention can become overwhelming and disappointing. There is nothing worse than working really hard to remember something just for it to fly away right when you really need it.
-
-And so it was with a great amount of bewildered curiosity that I heard the Storyteller Martin Shaw describe memorizing the entire Odyssey of Homer and that it takes multiple days to retell it in its entirety. That kind of scale just boggled my imagination.
-
-I was raised on the computer metaphor of memory. Learning is like "downloading" information that you store on the "hard drive" of your mind. The memories in your mind are therefore a kind of collection of random bits and pieces you hope you can find enough space for. Surely somewhere along the road you will run out of space just like that old broken down laptop shoved in the closet.  But even if you have "good memory" and won't run out of space, then surely something as massive as a whole book will get fuzzy and forgotten quickly?
-
-I have realized that our modern minds are becoming increasingly claustrophobic. We think less and less of our internal world in favor of more and more external technology. How have we come to live in a world that sees the Second Council of Nicaea's (787 AD) requirement for bishops as near impossible:
-
-> “Candidates for a bishop’s orders must know the Psalter by heart and must have read thoroughly, not cursorily, all the sacred Scriptures.”
-
-What follows is partially a journal, partially an invitation, to begin to rethink the way we treat our memory in teaching and study. In a world ever more flooded with distractions and noise, our understanding and practice of memory seems to have atrophied in favor of heaping resources and praise on the machines we increasingly rely on.
-
-We have also internalized the mechanistic metaphors with which our machines are organized.  In doing so we have increasingly started to understand ourselves in terms of computers and the paradigms that define digital data storage. This tends to encourage a one to one comparison of what we can "store" in a hard drive on a computer versus what we can "store" within our memory. This instantly puts us in a place of discouragement as we wade through the sea of information around us. But memory has been with humans far longer than computers.
-
-Proverbs 6:21 and Deuteronomy 6:8-9 both picture memory as a kind of strapping on and binding together. In many ways this is a freeing conception of memory in that it removes the perennial concern of "running out of space" and replaces it with a more accurate account of the living act of memory and recall.
-
-The actually philosophy and theory behind ideas of memory is far reaching and varied across many difference eras from the image heavy techniques of Hugh of St. Victor and Thomas Aquinas to the logic heavy method of Petra Ramus. Yet St. Augustine's observations of his own memory are a humbling reminder of how little we truly understand of ourselves:  "the force of mine own memory is not understood by me; though I cannot so much as name myself without it." - Confessions Book X, St. Augustine
-
-Therefore with a get amount of mystery and ambiguity I have taken a dive into memory techniques, I have started to realize a few consistently emerging principles that help make sense of things on a practical level.
-
-To start there seems to be two major forms of memory: Conscious and Subconscious.
-Conscious memory is all the stuff you intentionally work with and recall.
-Subconscious memory are all the things that have soaked into you over time.
-This distinction is also sometimes called "artificial" vs "natural" memory.
-
-Memory techniques and drills most often work on conscious memory.
-There are however strategies like comprehensible input, muscle memory drills, etc. that seek to fill memory on a subconscious level.
-
-The following principles are primarily aimed at conscious memory. However, I believe that much of it does transfer over to subconscious memory even if only implicitly.
+The following principles are primarily aimed at conscious memory. However, I believe that there seems to be some transfer over to subconscious memory though that is strictly anecdotal at this point.
 
 > [!note] Concepts to Think about How they Relate
-> Proximal affect 
-> And levels of processing
+> levels of processing
 
 # Memory is all about Associations
 
 1. Memory is all about associations. It is the core mechanic that makes things stick in your mind.
-   1. Example: Think of a cow or any animal you know well. You know its sound, name, associated colors, and can (at least roughly) picture it. From there you maybe even have a particular texture, smells, locations, and even stories all associated together flowing from one to the next. That constellation of things (which was given to you piece by piece by parents and teachers even before you remember) make the animal itself easy to remember and call to mind. Now compare a well known animal to one you do not know well or have only seen a few times. The lower density of associations should be easy to perceive.
+   1. Example: Think of a cow, or any animal you know well. You know its sound, name, associated colors, and can (at least roughly) picture it. You may even have a particular texture, smells, locations, and even stories all associated together flowing from one to the next. That constellation of associations (which was given to you piece by piece by parents and teachers even before you remember) make the animal itself easy to remember and call to mind. Now compare a well known animal to one you do not know well or have only seen a few times. The lower density of associations should be easy to perceive.
 2. Therefore, Memory's basic unit is association not space as we normally think of it. It is easier to remember many unique things that connect with others we are familiar with than many similar ones.
    1. Example: It can be hard to remember where you parked because you have done the same thing in the same car even at the same location many times.
 3. All memory systems and techniques are really just ways to find and form associations in a consistent and easily recallable manner.

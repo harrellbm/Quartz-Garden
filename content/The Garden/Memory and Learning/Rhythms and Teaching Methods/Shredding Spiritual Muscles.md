@@ -1,17 +1,13 @@
 ---
 publish: true
 created: 2025-04-16
-modified: 2025-06-17 13:24:33.567000-07:00
+modified: 2026-10-01T12:33:54.072-07:00
 tags:
-  - 🌿Sapling
   - 🙂Agree
   - 🟢Conviction
   - 📓Journal
-  - 🥾SpiritualPractices-EmbodiedLiving
   - 📃Epistle
   - 📝Essay
----
-
 ---
 
 > [!Note]

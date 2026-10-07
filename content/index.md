@@ -52,8 +52,8 @@ Here are some basic suggestions for using this garden:
 # Notes I have Worked in Recently
 
 - [[The Library/Book Catalog and Notes/A Manuel on the Book of Psalms.md|A Manuel on the Book of Psalms]]
-- [[The Garden/Technology and Tools/Concepts and Definitions/Pace Layers.md|Pace Layers]]
-- [[The Garden/Technology and Tools/Concepts and Definitions/Reality Filter.md|Reality Filter]]
+- [[The Garden/Technology and Tooling/General Definitions of Concepts and Frameworks/Pace Layers.md|Pace Layers]]
+- [[The Garden/Technology and Tooling/General Definitions of Concepts and Frameworks/Reality Filter.md|Reality Filter]]
 - [[The Library/Book Catalog and Notes/Unlimited Memory.md|Unlimited Memory]]
 - [[The Library/Book Catalog and Notes/Luther's Small Catechism.md|Luther's Small Catechism]]
 - [[The Library/Book Catalog and Notes/British Folk Tales.md|British Folk Tales]]
@@ -64,5 +64,5 @@ Here are some basic suggestions for using this garden:
 - [[The Library/Book Catalog and Notes/Verbatim Memory Tool for Memorizing Paul’s Epistle to the Ephesians.md|Verbatim Memory Tool for Memorizing Paul’s Epistle to the Ephesians]]
 - [[The Library/Book Catalog and Notes/Learn the Art of Memory.md|Learn the Art of Memory]]
 - [[The Library/Bible Book Notes/Psalms/Psalms-The Language of Our Heart.md|Psalms-The Language of Our Heart]]
-- [[In Process/Memorizing the Psalter with Athanasius.md|Memorizing the Psalter with Athanasius]]
-- [[The Library/Book Catalog and Notes/Letter to Marcellinus.md|Letter to Marcellinus]]
+- [[The Library/Book Catalog and Notes/Luther's commentary on the first twenty-two Psalms.md|Luther's commentary on the first twenty-two Psalms]]
+- [[The Garden/Poetry and Rhetoric/Meditations/Feeling Small.md|Feeling Small]]

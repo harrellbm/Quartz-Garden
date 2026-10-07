@@ -2,7 +2,7 @@
 publish: true
 title: To the Councilmen of All Cities in Germany that they Establish and Maintain Christian Schools
 created: 2026-06-02
-modified: 2026-06-02T15:11:03.812-07:00
+modified: 2026-09-16T13:31:04.758-07:00
 tags:
   - 📕Book
 ---
@@ -12,10 +12,10 @@ Useful Excerpts from "_To the Councilmen of All Cities in Germany that they Esta
 # About Teaching The Languages
 
 > [!quote]
-> Let us consider our former misery and darkness in which we sat. Germany, I trow, has never heard so much of God's Word as now; at least we find nothing like it in history. If we permit it to go by without thanks and honor, it is to be feared we shall suffer a still more dreadful darkness and plague. My, dear Germans, while the fair is at your doors; gather in the harvest while there is sunshine and fair weather; use the grace and Word of God while they are here. For, know this, God's Word and grace is a passing rainstorm, which does not return where it has once been. It came tot he Jews, but it passed over; now they have nothing. Paul brought it to the Greeks, but it passed over; now they have the Turk. Rome and the Latins hat it, too; but it passed over; now they have the pope. And Germans must not think you will have it forever; for ingratitude and contempt will not suffer it to remain. Take and hold fast, then, whoever can; idle hands cannot but have a lean year.
+> Let us consider our former misery and darkness in which we sat. Germany, I trow, has never heard so much of God's Word as now; at least we find nothing like it in history. If we permit it to go by without thanks and honor, it is to be feared we shall suffer a still more dreadful darkness and plague. My, dear Germans, while the fair is at your doors; gather in the harvest while there is sunshine and fair weather; use the grace and Word of God while they are here. For, know this, God's Word and grace is a passing rainstorm, which does not return where it has once been. It came to the Jews, but it passed over; now they have nothing. Paul brought it to the Greeks, but it passed over; now they have the Turk. Rome and the Latins had it, too; but it passed over; now they have the pope. And Germans must not think you will have it forever; for ingratitude and contempt will not suffer it to remain. Take and hold fast, then, whoever can; idle hands cannot but have a lean year.
 
 > [!quote]
-> But it is a sin and a disgrace that we must needs urge and be urged to train our children and youths and seek their best interests, when nature itself should drive us to do this and the examples even of the heathen afford us manifold instructions. there is not an irrational animal but looks after its young and teaches them what they need to know, except the ostrich, of which God says that she is hardened against her young ones, as though they were not hers, and leaves her eggs in the earth. And what would it profit us if we possessed and performed all else and became utter saints, and yet neglected the chief purpose of life, namely, the care of the young? I believe also that among outward sins none so heavily burdens the world in the sight of God nor deserves such severe punishment as the sin we commit against our children by not giving them and education.
+> But it is a sin and a disgrace that we must needs urge and be urged to train our children and youths and seek their best interests, when nature itself should drive us to do this and the examples even of the heathen afford us manifold instructions. There is not an irrational animal but looks after its young and teaches them what they need to know, except the ostrich, of which God says that she is hardened against her young ones, as though they were not hers, and leaves her eggs in the earth. And what would it profit us if we possessed and performed all else and became utter saints, and yet neglected the chief purpose of life, namely, the care of the young? I believe also that among outward sins none so heavily burdens the world in the sight of God nor deserves such severe punishment as the sin we commit against our children by not giving them an education.
 
 > [!quote]
 > Truly, if there were no other use for the languages, this alone ought to rejoice and move us, that they are so fine and noble a gift of God, with which He is now richly visiting and endowing us Germans, more richly indeed than any other land. There is little evidence that the devil suffered them to be revived through the universities and monasteries; these have, on the contrary, always raged against them and are still raging. For the devil smelt a rat and perceived that if the languages were revived, there would be a hole knocked in his kingdom which he might have difficulty stopping. Since he was unable, however, to prevent their being revived, his aim is now to keep them on such slender rations that they will of themselves decline and pass away. They are like an unwelcome guest who has come to his house; so he determines to show him such entertainment that he will not tarry long. Very few of us, my dear sirs, see through this wicked plot of the devil.
@@ -61,4 +61,4 @@ Useful Excerpts from "_To the Councilmen of All Cities in Germany that they Esta
 
 # The Full Text
 
-![[The Library/Ebooks and Articles/Luther/1524-To-the-Councilmen-of-All-Cities-in-Germany-that-they-Establish-and-Maintain-Christian-Schools.pdf]]
+![[The Library/Ebooks and Articles/Luther and Reformation/1524-To-the-Councilmen-of-All-Cities-in-Germany-that-they-Establish-and-Maintain-Christian-Schools.pdf]]

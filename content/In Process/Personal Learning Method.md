@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-03-23
-modified: 2026-05-07T09:47:45.022-07:00
+modified: 2026-10-01T11:30:23.016-07:00
 tags:
   - 🟡Consideration
   - 🙂Agree
@@ -15,13 +15,12 @@ Related Notes:
 [[Core Memory Principles]]
 [[Memorizing the Psalms]]
 [[Memory, the Things We Keep with Us]]
-[[Jack and the Magic Cellar]]
 [Types of Pedagogy](Types%20of%20Pedagogy.md)\
-[Basic Philosophies of Community Rhythm and Project Lifecycle](Basic%20Philosophies%20of%20Community%20Rhythm%20and%20Project%20Lifecycle)\
+[Basic Philosophies of Community Rhythm and Project Lifecycle](Basic%20Philosophies%20of%20Community%20Rhythm%20and%20Project%20Lifecycle.md)\
 [Bible Study Structures](Bible%20Study%20Structures.md)\
 [Embodiment of Community](Embodiment%20of%20Community.md)\
 [Failure Based Learning](Failure%20Based%20Learning.md)\
-[Faith Formation](Faith%20Formation)\
+[Faith Formation](Faith%20Formation.md)\
 [Gerhard Method of Theological Study](Gerhard%20Method%20of%20Theological%20Study.md)\
 [Grounded Learning](Grounded%20Learning.md)\
 [Personal Tool Load Out](Personal%20Tool%20Load%20Out.md)\
@@ -33,7 +32,7 @@ Related Notes:
 [Ways to Engage Scripture](Ways%20to%20Engage%20Scripture.md)\
 [Zone of Proximal Development](Zone%20of%20Proximal%20Development.md)\
 [Pedagogy of Space](Pedagogy%20of%20Space.md)\
-[Living Process for LCOS](Living%20Process%20for%20LCOS)\
+[Living Process for LCOS](Living%20Process%20for%20LCOS.md)\
 [Rhythm and Group Culture](Rhythm%20and%20Group%20Culture.md)\
 [Boredom](Boredom.md)\
 [Notes - AI and the Problem of Knowledge Collapse](Notes%20-%20AI%20and%20the%20Problem%20of%20Knowledge%20Collapse)\

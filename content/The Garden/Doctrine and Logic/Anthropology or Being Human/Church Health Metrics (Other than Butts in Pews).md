@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-07-01T15:07:03.385-07:00
+modified: 2026-07-23T11:40:59.707-07:00
 tags:
   - 🙂Agree
   - 🟢Conviction
@@ -25,7 +25,7 @@ tags:
 
 How many are there of:
 
-- Events - Occasional (usually annual) things that bring people together.
+- Events - Occasional (usually annual or monthly) things that bring people together.
 - Programs - Regular things that often run on a curriculum.
 - Groups - Regular gathering around a particular thing.
 - Spaces - Open ended places for people to gather (coffee hour, etc.)
@@ -36,6 +36,15 @@ How many are there of:
   - Come and Have Fun
   - Come and Learn
   - Come and Worship
+
+# Pipelines and Flows
+
+How do things feed into or cross over to each other?
+
+- Event Pipeline- How does coming to one event lead to coming to other events?
+- Leadership Pipeline - How does small scale volunteering lead to taking on the "bigger" roles in the church over time.
+- What is the overall flow between different areas of ministry? Are there connections or is there a lot of silos?
+- Age change flow - What is someone's path and experience like moving from say being a youth to an young adult? Are we preparing them for that kind of move or not?
 
 ## Further Analysis of These Entities
 

@@ -1,14 +1,18 @@
 ---
 publish: true
 created: 2026-05-21
-modified: 2026-04-09T14:53:37.473-07:00
+modified: 2026-07-22T10:36:12.766-07:00
 tags:
   - 🟢Conviction
   - 🙂Agree
+  - 📃Epistle
 ---
 
 > [!Summary] The Big Idea
 > Do you know how to pray?
+
+> [!note]
+> Portions uses as LCOS newsletter June 2026
 
 ---
 

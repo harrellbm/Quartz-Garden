@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-03-25
-modified: 2026-07-02T15:31:29.999-07:00
+modified: 2026-08-24T12:21:17.537-07:00
 tags:
   - 🔗index
 ---
@@ -58,6 +58,11 @@ De doctrina christiana. Especially book 10 on memory.
 The Marriage of Philology and Mercury - first set formalization of the seven liberal arts
 
 # Rhetoric in Renaissance
+
+# Erasmus
+
+A run through of how to use commonplace books and how to learn how to speak and write well.
+[On copia of words and ideas (De utraque verborem \[sic\] ac rerum copia) : Erasmus, Desiderius, d. 1536 : Free Download, Borrow, and Streaming : Internet Archive](https://archive.org/details/oncopiaofwordsid0000eras/page/38/mode/2up)
 
 ### Peter of Ravenna
 

@@ -11,4 +11,4 @@ tags:
   - 📕Book
 ---
 
-![[The Library/Ebooks and Articles/Learning and Teaching/ars-et-methodus-philipp-melanchthons-humanist-concept-of-philosophy-1nbsped-9783666570599-9783525570593_compress.pdf]]
+![[The Library/Ebooks and Articles/Learning and Teaching/Melanchthon and Associates/ars-et-methodus-philipp-melanchthons-humanist-concept-of-philosophy-1nbsped-9783666570599-9783525570593_compress.pdf]]

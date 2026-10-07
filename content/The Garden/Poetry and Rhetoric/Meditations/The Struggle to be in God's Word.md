@@ -1,9 +1,8 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-06-17T09:26:34.044-07:00
+modified: 2026-07-22T10:38:15.697-07:00
 tags:
-  - 🪴Sprout
   - 🙂Agree
   - 🟢Conviction
   - 🥾SpiritualPractices-EmbodiedLiving
@@ -15,7 +14,7 @@ tags:
 
 > [!note]
 > used Feb 2023 for OS #📃Epistle
-> Edited and used June 2026 for LCOS #📃Epistle
+> Edited and used July 2026 for LCOS #📃Epistle
 
 _**Related Epistle**_: [[Love the Lord Your God with all Your Heart]]
 

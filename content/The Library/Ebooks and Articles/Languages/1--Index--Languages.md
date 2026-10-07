@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-06-10
-modified: 2026-07-08T09:39:08.883-07:00
+modified: 2026-09-02T09:57:00.088-07:00
 tags:
   - 😐Neutral
   - 🟡Consideration
@@ -65,3 +65,13 @@ Brian Hamilton: Some resources for learning Ancient Greek <https://bdhamilton.c
 [Animal Story: A Graded Greek Reader – GlossaHouse](https://glossahouse.com/products/animal-story-a-graded-greek-reader)
 
  [Behold Our King: 50 Scenes from the Life of Jesus in Koine Greek – GlossaHouse](https://glossahouse.com/products/behold-our-king-50-scenes-from-the-life-of-jesus-in-koine-greek)
+
+# Spanish
+
+[Spanish - Comprehensible Input Wiki](https://comprehensibleinputwiki.org/wiki/Spanish)
+
+<https://www.pbslearningmedia.org/collection/salsa-spanish-for-children/>
+
+<https://www.learner.org/series/destinos-an-introduction-to-spanish/unit-i/>
+
+[1 1 1 Unidad 01 SALUDOS - Hola, soy Elena - YouTube](https://www.youtube.com/watch?v=p_v7pl_bzaU)

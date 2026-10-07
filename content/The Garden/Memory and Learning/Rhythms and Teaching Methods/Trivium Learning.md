@@ -69,7 +69,7 @@ How can you communicate what you know and persuade others toward the truth?
 Here is a good article about taking notes with the trivium as the guide:
 [Classical Note Taking Method](https://andrewbharker.substack.com/p/classical-notes)
 
-![[The Wilderness/Classical_Notes_Complete_Set.pdf]]
+![[The Wilderness/Interesting Tidbits/Classical_Notes_Complete_Set.pdf]]
 
 ## Use Method
 
