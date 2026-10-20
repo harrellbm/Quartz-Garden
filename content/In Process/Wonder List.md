@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2025-04-02
-modified: 2026-07-30T14:03:40.564-07:00
+modified: 2026-10-08T09:45:54.718-07:00
 tags:
   - 🌲Evergreen
   - 📓Journal
@@ -11,6 +11,14 @@ tags:
 > A running list of random things I am wondering about right now.
 
 ---
+
+- What is the basic nature of the Universe?
+  - [[Cosmology]],[[A Grounded Cosmology and a Creaturely Anthropology]], [[Creation Accounts Ordering of Foundational Elements of the Natural and Built Environment]], [[My Thoughts on Cosmology]],[[The Starting Point of Theology and Cosmology]], [[Abstract Basis of Life]]
+  - How much of that nature is knowable from a human perspective?
+  - What is the nature of Humanity?
+    - [[A Creature Among Machines]], [[A Grounded Cosmology and a Creaturely Anthropology]], [[Embodiment of Community]],
+    - How do we live, learn, and remember best?
+      - [Enscribe It on Your Heart](Enscribe%20It%20on%20Your%20Heart), [Foundations of Discipleship](Foundations%20of%20Discipleship), [The Biblical Rhythm of Time and Rest](The%20Biblical%20Rhythm%20of%20Time%20and%20Rest), [Practicing Community Rhythms, Space, and Projects](Practicing%20Community%20Rhythms,%20Space,%20and%20Projects.md),
 
 - How do we actually have a confessional position on worship and practice that is not in the extreme of imposition of tradition on consciences or the prideful jettisoning of heritage. [[What is Liturgy]]
 

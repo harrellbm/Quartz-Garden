@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2025-06-17 14:36:04.779000-07:00
+modified: 2026-10-15T09:00:53.979-07:00
 tags:
   - 🌱Seed
   - 🙂Agree
@@ -20,7 +20,7 @@ _**The Big Idea**_: We can encourage a community characterized by child-like won
 >
 > - 1 Timothy 4:8
 
-_**Related Notes**_: [[Patterns of Liturgy-The Rhythm of Life]], [[Personal Reflections on My Personal Rhythms]], [[Rhythm Reset]], [[Thoughts on Liturgy and Rhythm]], [[Basic Philosophies of Community Rhythm and Project Lifecycle]]
+_**Related Notes**_: [[Patterns of Liturgy-The Rhythm of Life]], [[Personal Reflections on My Personal Rhythms]], [[Rhythm Reset]], [[Thoughts on Liturgy and Rhythm]], [[Practicing Community Rhythms, Space, and Projects]]
 
 ---
 
@@ -50,86 +50,6 @@ Justification only way to truly fix broken rhythms 
 
 Doctors only slow down the process of decay in our bodies 
 
-# Marching to Whose Drum?
-
-We increasingly live in a world where pat answers are quickly falling apart, and have been for generations. As technology and Artificial Intelligence continue to grow and morph, the bankruptcy of Descartes and rationalism is becoming more apparent than ever. If a machine can one day “think” and work much faster and more efficiently than me. What am I actually good for? Is the solution to become a machine myself? Or has there always been a different impetus for Human life than productivity and efficiency? And if so, what is that alternative telos? Without any foundation, these questions could easily make one go mad with fear and dread. 
-
-However, being firmly rooted in the incarnate nature of our faith, we can see that the cool autocracy of the mind is not the laudable lifestyle it has so long been hailed to be. Rather, the very rhythms of sleeping, eating, learning, loving, etc. are the core experiences of what it means to be alive. Yet we often seek to either perfect, or avoid our human rhythms. The life of mindless ease and entertainment or mechanical efficiency seem to be the main lifestyles promoted around us. We either hope to live like a blob or a spun spring without much middle ground. 
-
-And no matter which direction we may lean, life has a way of frustrating both. Even when one’s ideal state of living is achieved for a little while (be it on vacation, or when the project finishes) there is little lasting fulfillment and contentment. Both leave you wanting more. This is equally true within the realm of work and rest as it is within the realm of Spiritual formation. 
-
-My first introduction to [[Spiritual Disciplines]] was in high school. Read books on discipline and I tried to keep up with all of them. Call of monasticism was attractive. Fanatical adherence burnt me out. Still have a bit of a messed up hunger que from intense fasting.  
-
-So as we think of addressing and organizing human rhythms (especially spiritual ones) we need to avoid falling off the horse either direction into fanatical monasticism or secular apathy on the other. 
-
-## The Nature of Time
-
-Need to address the nature and use of time. Time is a gift not a commodity. 
-
-Warning of Jesus about being anxious 
-
-Psalms remind us of God’s faithfulness before our memory or intentionality. 
-
-Have everyone check their watches or phones. Do you have time for this? 
-
-Have you ever heard or said one of these sayings?
-
-Time is money.
-
-I wish I had more hours in the day. 
-
-You need to spend your time wisely.
-
-We have it ingrained in us that time is something we can control. There is a sense that if we can allocate our time correctly then wealth, health, and prosperity will be ours through our effort and organization. 
-
-But all of us live with the reality that time often gets away from us. Whether it is because we have a hard time sticking to our schedule and plans or because unexpected things pop into our day. Time is often much less under our control than we like to think.  
-
-Time is also one of those things we often forget is treated differently by different cultures. Hebrew measurements of time allowed for the irregularities of how long a lunar month was. It was the Egyptians and later Roman’s that preferred set 30 day months 
-
-But Jesus asks the piercing question: 
-
-And which of you by being anxious can add a single hour to his span of life? - Matthew 6:27
-
-We are not in control of time. In fact, Our lives are much smaller than we often think about them as:
-
-A voice says, “Cry!”And I said, “What shall I cry?” All flesh is grass, and all its beauty is like the flower of the field. The grass withers, the flower fades when the breath of the Lord blows on it; surely the people are grass. The grass withers, the flower fades, but the word of our God will stand forever. - Isaiah 40
-
-None of us have been guaranteed any amount of time here on earth. Which can take us one of two ways. Either we despair over the future and its uncertainty. Or we can turn toward God to learn His attitude toward time. 
-
-Thinking about time in God’s terms breaks us out of our hectic results driven culture. 
-
-But do not overlook this one fact, beloved, that with the Lord one day is as a thousand years, and a thousand years as one day. The Lord is not slow to fulfill his promise as some count slowness, but is patient toward you - 2 Peter 3 
-
-God is eternal and his word has lasted long before us and will be here long after us. When we look at time like this, we can see beyond our lives to God’s big beautiful picture of life and salvation.   
-
-Time is a gift and not a commodity
-
-Liturgical calendar helps us learn this lesson that is often illusive. We structure our worship year around the story of God and his idea of time.  
-
-Advent, Christmas, Epiphany, Lent, Easter, Pentecost, Season After Pentecost.  
-
-Advent is all about slowing down and waiting. Ironic that we often find ourselves the most busy during this season. 
-
-And so we are challenged to think about the way our ideas and attitude about time affects the way we live our lives. 
-
-How would shifting our mindset from thinking of time as a commodity to time as a gracious Gift from God affect the way we live our lives?
-
-A gift is something you want to receive with gratitude. 
-
-We can value every moment. Whether it is exciting or ordinary.
-
-We can make space for interruptions and unforeseen events and look for what God may be up to. Because even those moments are a gift.
-
-Everything doesn’t have to rely on me and my ability to have it together. 
-
-We often think of our life beginning when we have memories or were able to think clearly for ourselves. But the Psalms teach us one final way of thinking about our life and time.  
-
-Upon you I have leaned from before my birth; you are he who took me from my mother's womb. My praise is continually of you. - Psalm 71:6
-
-From the earliest times of our lives we see the Psalms reminding us that we can praise God for his faithfulness to us before we ever even remember. And can confidently say that He has been my God since before I was even born. Because the love and grace I receive from Jesus is not based on my own recollection or ability to understand. But it is based on the eternal unchangeable promises of Jesus. Psalm 22 confidently proclaims:
-
-> On you was I cast from my birth, and from my mother's womb you have been my God.- Psalm 22:10
-
 ## The Nature of Rhythms 
 
 We import a whole lot of stuff into understanding what the image of God is. What if it is being patterned after the rhythms of God himself 
@@ -141,102 +61,6 @@ Habits and practices are valuable but the underlying way of being is the importa
 Saint and sinner dynamic we need to think in terms of both sides
 
 The ultimate goal of the rhythms is shalom whole body and world restoration
-
-## Forces at Work within a Rhythm
-
-#### Action and Rhythm are not Mechanical 
-
-Rhythm and habit not a mechanical way to be who we are meant to be. Idea of being white washed tombs from Jesus 
-
-#### Intentional and Unintentional Rhythms
-
-Also the difference between rhythms that have shaped us intentionally and unintentionally. Cognitive, pre-cognitive and emotionally. The importance of implicit memory in the early years of life, but also maybe in all of life as well?  
-
-#### Outside pressures
-
-Outside pressures and expectations (wanted and unwanted)
-
-Accountability personally encouraged or enforced
-
-Milgram experiment good example of situational pressure changing the things one is willing to do 
-
-#### Entropy
-
-Entropy of fragile humanity, sin and brokenness.
-
-Pull of rhythm entropy
-
-#### Interruption and Changing Seasons
-
-interruption of unexpected events
-
-Interruption of others
-
-Interruption of changing seasons of life
-
-#### Schedule Entrapment
-
-Over Rigidity of perfectionism and pride 
-
-The idea of Schedule entrapment where the chronemics of a schedule end up being the driving force rather than the underlying purpose of the rhythms. I.e. 
-
-Being obsessed with getting tasks done to the detriment of your health and the health of those working with you. 
-
-#### Emotional Motivation and Demotivation
-
-Idea of what do you do when you don't want to stay in a rhythm 
-
-Also what do you do with the entropy of a rhythm or when interruptions disrupt things. Investigate the idea of renewal of rhythms and orientation
-
-#### Spending Commodities or Giving and Receiving Gifts?
-
-Reception of Grace and forgiveness 
-
-Reminder of time as gift
-
-Rhythm giving time to something or someone
-
-#### Personal decision and planning 
-
-What are the things we plan to do and how organized or unorganized are we?
-
-#### Things Hidden from ourselves 
-
-Johari’s window good reminder of realistic expectations of what we can see about ourselves 
-
-#### Misperception of Rest
-
-Tv as unwinding but not really. It is a ton of stimulation to our brain and senses. Yet we treat it like something to unwind with. Why is that? It seems kind of like a nicotine addiction that is perceived as calming yourself down when you smoke. 
-
-[[Rhythms of Rest]]
-
-[[The Biblical Rhythm of Time and Rest]]
-
-#### Enculturation and [[Repristination]]
-
-How the rhythms we see modeled are not always from a singular cultural source. 
-
-Address danger of [[Repristination]]
-
-The idea of a community’s living memory 
-
-### Notes from Marriott 
-
-Difference between alter and pulpit ministry and word and sacrament ministry 
-
-All action forms us no matter what. Not a question of what is or isn’t formative but to what extent and how a particular action or rhythm forms us 
-
-Environment effects us and we affect our environment 
-
-Action is a single event that is carried out by an individual
-
-Internal and external actions 
-
-Rhythm is an action or set of actions repeated regularly over time 
-
-Bring emotions and the gospel into the conversation 
-
-Maybe not totally blow up program paradigm but find how we can develop rhythm in the program 
 
 # Ways to Organize Liturgical Rhythms 
 
@@ -815,3 +639,65 @@ Ten Commandments 
 Psalm 1 
 
 Psalm 119
+
+Example of learning rhythm with Cana eating 
+
+Putting off old self and putting on new self. Idea if a unifying rhythm of daily Christian life 
+
+The point of rhythm is to develop character and then character informs the rhythms we seek to embody
+
+Paul talking about suffering producing endurance, endurance producing character, and character producing hope.
+
+Colossians 3:9–17 (CSB): since you have put off﻿ the old self﻿ with its practices 10 and have put on﻿ the new self. You are being renewed in knowledge according to the image of your﻿ Creator. 11 In Christ there is not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave and free; but Christ is all and in all. 
+
+THE CHRISTIAN LIFE
+
+12 Therefore, as God’s chosen ones, holy and dearly loved, put on compassion, kindness, humility, gentleness, and patience, 13 bearing with one another and forgiving one another if anyone has a grievance against another. Just as the Lord has forgiven you, so you are also to forgive. 14 Above all, put on love, which is the perfect bond of unity. 15 And let the peace of Christ, to which you were also called﻿ in one body, rule your hearts. And be thankful. 16 Let the word of Christ dwell richly among you, in all wisdom teaching and admonishing one another through psalms, hymns, and spiritual songs, singing to God with gratitude in your hearts. 17 And whatever you do, in word or in deed, do everything in the name﻿ of the Lord Jesus, giving thanks to God the Father through him. - Colossians 3:12-17
+
+22 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, 23 gentleness, self-control; against such things there is no law. - Gal 5:22-23
+
+Rhythm can be the embodiment of character 
+
+Think about rhythms that helps us build character 
+
+Need to pull important things from a case for character by biermann
+
+Rhythm can also be thought of as process or walking in the paths as the psalms say
+
+Also strikes me that the blessing of scripture are all rhythm based and not ending or goal based
+
+In other words it’s all about the journey and who you become along the way not the arrival at some mythical end. Even heaven and new earth are all about a new life and rhythm not some static arrival
+
+# Core Community Rhythms 
+
+Rhythm as a way to conceptualize all the important aspects our lives should encompass. 
+
+Rhythm as a lens through which to understand the human creature. A wholistic way to understand ourselves 
+
+Isolation of emotions or reason are dangerous and unproductive 
+
+Rhythm is common thread between all of them 
+
+Ticking of mind to sort and sift ideas and experiences 
+
+Rolling and flow of emotions but with a rhythm. Joy of meeting sadness or parting 
+
+All of the beating rhythm of the body 
+
+Health is defined as balanced rhythm 
+
+Sickness and brokenness are defined as malformed or mistimed rhythms 
+
+Justification only way to truly fix broken rhythms 
+
+Doctors only slow down the process of decay in our bodies 
+
+Something that is life long and continual
+
+Can be embodied in any number of ways
+
+Habits and practices are valuable but the underlying way of being is the important part 
+
+Saint and sinner dynamic we need to think in terms of both sides
+
+The ultimate goal of the rhythms is shalom whole body and world restoration

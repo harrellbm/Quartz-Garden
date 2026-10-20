@@ -16,7 +16,7 @@ Related Notes:
 [[Memorizing the Psalms]]
 [[Memory, the Things We Keep with Us]]
 [Types of Pedagogy](Types%20of%20Pedagogy.md)\
-[Basic Philosophies of Community Rhythm and Project Lifecycle](Basic%20Philosophies%20of%20Community%20Rhythm%20and%20Project%20Lifecycle.md)\
+[Practicing Community Rhythms, Space, and Projects](Practicing%20Community%20Rhythms,%20Space,%20and%20Projects.md)\
 [Bible Study Structures](Bible%20Study%20Structures.md)\
 [Embodiment of Community](Embodiment%20of%20Community.md)\
 [Failure Based Learning](Failure%20Based%20Learning.md)\

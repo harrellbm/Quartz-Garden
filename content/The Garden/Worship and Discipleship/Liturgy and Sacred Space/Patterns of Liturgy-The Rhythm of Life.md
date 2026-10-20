@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-04-09T22:00:26.100Z
+modified: 2026-10-15T16:36:04.394Z
 tags:
   - 🍋Fruit
   - 🙂Agree
@@ -20,7 +20,7 @@ tags:
 > - Used for LCOS Jan 2025.
 > - Posted to Substack as in its current state Jan 2025
 
-_**Related Notes**_: [[Models of Human Rhythms]], [[Personal Reflections on My Personal Rhythms]], [[Rhythm Reset]], [[Thoughts on Liturgy and Rhythm]], [[Basic Philosophies of Community Rhythm and Project Lifecycle]]
+_**Related Notes**_: [[Models of Human Rhythms]], [[Personal Reflections on My Personal Rhythms]], [[Rhythm Reset]], [[Thoughts on Liturgy and Rhythm]], [[Practicing Community Rhythms, Space, and Projects]]
 
 ---
 

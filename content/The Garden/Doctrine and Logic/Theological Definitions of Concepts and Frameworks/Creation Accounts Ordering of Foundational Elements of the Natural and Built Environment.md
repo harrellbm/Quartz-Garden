@@ -31,4 +31,4 @@ This also shows a beautiful and interwoven relationship between time and space w
 These are related ideas:
 [[Models of Human Rhythms]]
 [[My Thoughts on Cosmology]]
-[[Basic Philosophies of Community Rhythm and Project Lifecycle]]
+[[Practicing Community Rhythms, Space, and Projects]]

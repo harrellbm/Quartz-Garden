@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-04-09T22:00:27.559Z
+modified: 2026-10-15T16:36:04.456Z
 tags:
   - 🌱Seed
   - 🙂Agree
@@ -49,4 +49,4 @@ tags:
 
 [[Working Genius Team and Project Lifecycle]]
 
-[[Basic Philosophies of Community Rhythm and Project Lifecycle]]
+[[Practicing Community Rhythms, Space, and Projects]]

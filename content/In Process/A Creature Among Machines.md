@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-10-01T11:50:50.732-07:00
+modified: 2026-10-08T10:36:15.355-07:00
 tags:
   - 😁Strongly-Agree
   - 📝Essay
@@ -56,6 +56,12 @@ Similar Notes:\
 > I enjoyed reading this, and you make some really excellent points.  I love the turn to nephesh—I haven't seen anyone do this before, and I think it is helpful.  If you wrote a "part 4," I'd love to see you explicitly apply this to the AI conundrum of part 1.
 >
 > I also don't think your critique of Smith cuts as deeps as you think.  You don't spend much time on it, but I'm not sure he is quite making the compartmentalized argument that you are reading.  If you were going to publish this, you'd want to do a bit more work on that, I think.  I read lots of people trying to critique Smith, but only a few do it well.  Have you read Will Fredstrom's article on taking Smith to Lutheran Church?  He does a good job with this.
+
+# TODO Split argumentation and goals of essays
+
+- Creature among machines - against mechanistic reductionism pointing
+- Creature among things - against techno-Platonism, dualism, and techno-hedonism
+- Creature Out of Dirt and Breath - final push to a full look at nephesh and how that functions as a foundational perspective below mechanism and pushes out Platonism. being is both physical and spiritual. living in limit and with purpose for life and beauty.
 
 we have the double poison:
 
