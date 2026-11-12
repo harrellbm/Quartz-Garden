@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2025-06-17 14:40:13.371000-07:00
+modified: 2026-11-04T12:54:21.652-08:00
 tags:
   - 🌱Seed
   - 🙂Agree
@@ -38,7 +38,7 @@ What does the space look like now?
 
 Beginning with colors, our entryway has: reds, pink, black, dark grey, light grey, green, blue, purple, various woods, and cream stone. 
 
-The design for our [[Sanctuary]] is regal, modern, symmetrical and clean.  The design of our entryway does not match this or flow from any defined design pattern.  
+The design for our Sanctuary is regal, modern, symmetrical and clean.  The design of our entryway does not match this or flow from any defined design pattern.  
 
 What do we want it to look like?
 

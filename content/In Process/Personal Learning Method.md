@@ -35,7 +35,7 @@ Related Notes:
 [Living Process for LCOS](Living%20Process%20for%20LCOS.md)\
 [Rhythm and Group Culture](Rhythm%20and%20Group%20Culture.md)\
 [Boredom](Boredom.md)\
-[Notes - AI and the Problem of Knowledge Collapse](Notes%20-%20AI%20and%20the%20Problem%20of%20Knowledge%20Collapse)\
+[AI and the Problem of Knowledge Collapse](AI%20and%20the%20Problem%20of%20Knowledge%20Collapse.md)\
 [Topological Navigation](Topological%20Navigation.md)\
 [Attention](Attention.md)
 

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-11-19
-modified: 2026-04-09T22:00:26.211Z
+modified: 2026-11-04T12:55:29.786-08:00
 tags:
   - 🌱Seed
   - 😐Neutral
@@ -27,4 +27,4 @@ I think from a Christian perspective the idea of image of God is a better altern
 
 As I think about this more it feels like what we are really after is a honing and learning in our conscience. What we truly deeply “like” should be the things that are inline with the core realty of the universe which is that God created and ordered it. So the things with the most life that are the best reflection of my image bearing are the things that pull us closer to an understanding and experience of God and His good order
 
-Further article: [Wholeness and Feeling in Structure-Enhancing Transformations]([https://christopher-alexander-ces-archive.org/research/wholeness-and-feeling-in-structure-enhancing-transformations/]\(https://christopher-alexander-ces-archive.org/research/wholeness-and-feeling-in-structure-enhancing-transformations/\))
+Further article: [Wholeness and Feeling in Structure-Enhancing Transformations](https://christopher-alexander-ces-archive.org/research/wholeness-and-feeling-in-structure-enhancing-transformations/)

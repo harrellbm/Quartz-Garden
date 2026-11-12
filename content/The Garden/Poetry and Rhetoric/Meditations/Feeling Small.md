@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-03-19
-modified: 2026-03-23 11:00:14.640000-07:00
+modified: 2026-11-04T12:55:45.898-08:00
 tags:
   - 🟢Conviction
   - 😁Strongly-Agree
@@ -9,7 +9,7 @@ tags:
 ---
 
 > [!Note]
-> Used as LCOS [#📃Epistle](#📃Epistle) April 2026.
+> Used as LCOS #📃Epistle April 2026.
 
 ---
 

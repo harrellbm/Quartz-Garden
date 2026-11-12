@@ -1,11 +1,9 @@
 ---
 publish: true
 created: 2026-01-27
-modified: 2026-10-01T12:39:03.591-07:00
+modified: 2026-11-04T11:55:12.026-08:00
 tags:
-  - 🌱Seed
-  - 😐Neutral
-  - 🟡Consideration
+  - 🔗index
 ---
 
 > [!Summary] The Big Idea
@@ -17,6 +15,7 @@ tags:
 
 1. [Bible Search and Study Tools - Blue Letter Bible](https://www.blueletterbible.org/)
 2. [Parabible](https://parabible.com/Genesis/1)
+3. [Bible APIs and Digital Scripture Data Sets for App Integration - Get.Bible](https://get.bible/bible-data-sets/)
 
 # Databases and Resources
 

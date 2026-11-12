@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Church Entryway
 created: 2024-10-22
-modified: 2026-04-01T14:32:59.832-07:00
+modified: 2026-11-04T12:54:09.508-08:00
 tags:
   - 🪴Sprout
   - 🙂Agree
@@ -89,7 +89,7 @@ In addition to this, gathering, sharing information, and creating atmosphere are
 
 Beginning with colors, our entryway has: reds, pink, black, dark grey, light grey, green, blue, purple, various woods, and cream stone. 
 
-The design for our [[Sanctuary]] is regal, modern, symmetrical and clean.  The design of our entryway does not match this or flow from any defined design pattern.  
+The design for our Sanctuary is regal, modern, symmetrical and clean.  The design of our entryway does not match this or flow from any defined design pattern.  
 
 ### What do we want it to look like?
 

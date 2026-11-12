@@ -65,4 +65,4 @@ Here are some basic suggestions for using this garden:
 - [[The Library/Book Catalog and Notes/Learn the Art of Memory.md|Learn the Art of Memory]]
 - [[The Library/Bible Book Notes/Psalms/Psalms-The Language of Our Heart.md|Psalms-The Language of Our Heart]]
 - [[The Library/Book Catalog and Notes/Luther's commentary on the first twenty-two Psalms.md|Luther's commentary on the first twenty-two Psalms]]
-- [[The Garden/Poetry and Rhetoric/Meditations/Feeling Small.md|Feeling Small]]
+- [[The Library/Quotes/Martin Shaw.md|Martin Shaw]]

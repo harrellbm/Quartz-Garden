@@ -51,7 +51,7 @@ It is also helpful for automating some of the more mind numbing secretarial work
 
 All of this to say that AI can be useful but it is important to know what kind of tool it is. It is easy to treat it like a human or to rely on it without secondary sources of information. I will say that the online searches with Gemini and Copilot have made it easy to access some of those secondary sources which helps address that concern within the tool. That being said it is still using AI as the filter for what secondary sources are available in the first place. A uniform reliance like this can end up locking you out of other potential paths of inquiry.
 
-See: [[Notes - AI and the Problem of Knowledge Collapse]] for notes from a research article that actresses some of these concerns.
+See: [[AI and the Problem of Knowledge Collapse]] for notes from a research article that actresses some of these concerns.
 
 ---
 

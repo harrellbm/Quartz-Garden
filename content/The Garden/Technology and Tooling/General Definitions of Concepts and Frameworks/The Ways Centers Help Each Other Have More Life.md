@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-04-09T22:00:26.175Z
+modified: 2026-11-04T12:55:17.129-08:00
 tags:
   - 🌱Seed
   - 🙂Agree
@@ -69,7 +69,7 @@ The idea that centers in themselves need to be strong and well defined in order 
 >
 > - Nature of Order, bk 1., p. 156
 
-Further Discussion: [Strong Centers in all Levels of Scale]([https://christopher-alexander-ces-archive.org/research/strong-centers-in-all-levels-of-scale/]\(https://christopher-alexander-ces-archive.org/research/strong-centers-in-all-levels-of-scale/\))
+Further Discussion: [Strong Centers in all Levels of Scale](https://christopher-alexander-ces-archive.org/research/strong-centers-in-all-levels-of-scale/)
 
 # 3. Boundaries
 
@@ -126,7 +126,7 @@ A way of thinking about the actual shape and function of empty space in an area 
 >
 > - Nature of Order, bk. 1, p. 176
 
-Another discussion of Positive Space: [The Unfolding of Public Space and Gardens as Positive Space]([https://christopher-alexander-ces-archive.org/research/the-unfolding-of-public-space-and-gardens-as-positive-space/]\(https://christopher-alexander-ces-archive.org/research/the-unfolding-of-public-space-and-gardens-as-positive-space/\))
+Another discussion of Positive Space: [The Unfolding of Public Space and Gardens as Positive Space](https://christopher-alexander-ces-archive.org/research/the-unfolding-of-public-space-and-gardens-as-positive-space/)
 
 # 6. Good Shape
 
@@ -202,7 +202,7 @@ But also Spacial ambiguity can form interlock between centers. Which means that 
 
 Contrast can be in more than just color, it can be in function, material, or even the thing and the empty space around it.
 
-But argues that contrast needs to be intentional and actually help centers have more [[Life Together]]. There is a kind of contrast that creates separation and disunity rather than promoting life and the wholeness of the centers.
+But argues that contrast needs to be intentional and actually help centers have more Life Together. There is a kind of contrast that creates separation and disunity rather than promoting life and the wholeness of the centers.
 
 Exercise for understanding the fifteen properties:
 

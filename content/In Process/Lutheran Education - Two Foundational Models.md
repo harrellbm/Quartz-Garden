@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-07-08
-modified: 2026-09-28T11:01:27.833-07:00
+modified: 2026-10-21T08:40:54.230-07:00
 tags:
   - 📝Essay
   - 🙂Agree
@@ -9,7 +9,7 @@ tags:
 ---
 
 > [!Summary] The Big Idea
-> Clarity on the underlying model of a school can help facilitate clear thinking and problem solving. Without this clarity, schools quickly drift or stagnate. There are fundamentally two core models that have been used to found and run Lutheran Schools:
+> Clarity on the underlying model of a school can help facilitate clear thinking and problem solving. Without this clarity, schools quickly drift or stagnate. There are fundamentally two core historic models that have been used to found and run Lutheran Schools:
 >
 > 1. The school serves a felt need in the community. It functions as an entry point into the church and a place to share the Gospel with unchurched families. This is often called the **Missional Model**.
 > 2. The school serves Lutheran families to provide their children a distinctly Lutheran Education. The core goal of this kind of school is to raise up future pastors, church workers, and grounded Lutheran individuals. This is often called the **Parochial Model**.
@@ -56,10 +56,14 @@ This model has often found itself working to address the same need for church wo
 2. Each of the present pastors is serving an average of three congregations besides conducting a school;
 3. Many more students could be won for church work if they could attend a school near home." - From [The Concordia University System — Past, Present and Future - The Lutheran Church—Missouri Synod](https://www.lcms.org/cus-future)
 
-As can be seen, we are not facing problems that are particularly new. Yet the Parochial model starts from a fundamentally different place from the Missional model. Parochial schools aim to train people **for** mission rather than **being** the mission itself. Meaning that the marketability of a Parochial school is not it's primary concern unlike a Missional school. Rather they are established to accomplish the foundational work of education for our Lutheran children to become the leaders of tomorrow.
+As can be seen, we are not facing problems that are particularly new. Yet the Parochial model starts from a fundamentally different place from the Missional model. Parochial schools aim to train people **for** mission rather than **being** the mission itself. Meaning that the marketability of a Parochial school is not it's primary concern, unlike a Missional school. Instead, a Parochial school is established to accomplish the foundational work educating our Lutheran children to become the leaders of tomorrow.
 
 Key questions that arise from this model are:
 
 - How does our teaching equip our children to share the Gospel?
 - Are our children being trained and equipped not just as isolated believers but as leaders for the church and the community at large?
 - What foundational skills are our children missing from their current education and how does our teaching help offer those skills?
+
+# Option 3: A New Horizon?
+
+What would it take to imagine a school that combines or re-envision a school's place within a church and community?

@@ -19,7 +19,7 @@ Similar Notes:
 [[The Echo Chamber Squeeze]]
 [[Religion of Technology]]
 [[Soundbite Culture]]
-[[Notes - AI and the Problem of Knowledge Collapse]]
+[[AI and the Problem of Knowledge Collapse]]
 [Principles for Working with Tech Tools](Principles%20for%20Working%20with%20Tech%20Tools.md)
 
 ---

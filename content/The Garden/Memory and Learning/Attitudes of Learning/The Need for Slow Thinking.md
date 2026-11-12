@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-12-11
-modified: 2026-04-09T22:00:23.990Z
+modified: 2026-10-21T19:57:52.139Z
 tags:
   - 🪴Sprout
   - 😁Strongly-Agree
@@ -21,7 +21,7 @@ tags:
 
 Slow thinking is especially needed in a world that is increasingly obsessed with the artificial synthesis of information by AI. While that may be useful in particular domains, it should not be a replacement for the hard mental work of thinking for ones self and applying ones beliefs to all of life.
 
-- A particular area slow thinking can be seen to be important is with [[Notes - AI and the Problem of Knowledge Collapse]]. Just because a piece of information is statistically significant does not mean that it is the most important or true way to think or be.
+- A particular area slow thinking can be seen to be important is with [[AI and the Problem of Knowledge Collapse]]. Just because a piece of information is statistically significant does not mean that it is the most important or true way to think or be.
 
 Our thinking is shaped by the way we live. This can be seen in the idea of the [[Pedagogy of Space]]. That is, the way our world is physically structured around us teaches and promotes particular ways of life. Not only this, but learning happens over time through repetition, practice and [[Failure Based Learning]].
 

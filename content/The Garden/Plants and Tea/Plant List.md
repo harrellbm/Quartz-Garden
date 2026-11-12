@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-04-12
-modified: 2026-05-26T11:33:49.612-07:00
+modified: 2026-11-04T12:56:16.994-08:00
 tags:
   - 🔗index
 ---
@@ -32,7 +32,7 @@ Similar Ideas:\
   - Mandarin Tree
   - Navel Orange Tree
 - [[#Peach Tree]]
-- [[#Thanksgiving Cactus]]
+- Thanksgiving Cactus
 - [[#Madagascar Jasmine]]
 - [[#Snake Plant]]
 - [[#Lavender ]]

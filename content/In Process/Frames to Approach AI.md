@@ -11,7 +11,13 @@ tags:
 
 ---
 
-Industrialization of language 
+AI Fulfilling different dreams
+
+- The Industrialist's dream for mass-production
+- The Emotionalist's dream of having an always available me-focused conversation partner
+- The Data Miner's dream of finding new and obscure connections
+- The Alchemist's dream of refinement and assent
+- The Sloth's dream of offloading work
 
 Techno-Platonism 
 

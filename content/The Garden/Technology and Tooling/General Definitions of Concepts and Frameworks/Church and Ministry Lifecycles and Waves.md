@@ -11,7 +11,7 @@ tags:
 > [!Summary] The Big Idea
 > Churches and Ministries share a common set of dynamics for how an organization tends to move through time. Leaders can either accept the common course of things, or be willing to harness them.
 
-In the hobbit Gollum asks Bilbo this riddle:
+In the hobbit, Gollum asks Bilbo this riddle:
 _This thing all things devours;\
 Birds, beasts, trees, flowers;\
 Gnaws iron, bites steel;\

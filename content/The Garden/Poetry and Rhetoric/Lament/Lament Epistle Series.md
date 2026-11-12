@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-04-01T14:34:46.655-07:00
+modified: 2026-11-04T12:55:51.409-08:00
 tags:
   - 🌿Sapling
   - 😁Strongly-Agree
@@ -161,7 +161,7 @@ God is a God of history and promise.  He has rescued our forefathers in the pas
 
 (Used in OS September  2022)
 
-As life begins to pick up for our teachers and students, I pray that every family finds peace and joy in this new Fall season! It is amazing to see how our [[Life Together]] here at Our Saviors continues to grow under the continued provision of the Holy Spirit. We continue our discussion around the practice of lament by taking a look into the sobering reality of where we stand before God. 
+As life begins to pick up for our teachers and students, I pray that every family finds peace and joy in this new Fall season! It is amazing to see how our Life Together here at Our Saviors continues to grow under the continued provision of the Holy Spirit. We continue our discussion around the practice of lament by taking a look into the sobering reality of where we stand before God. 
 
  "But I am a worm and not a man, scorned by mankind and despised by the people. All who see me mock me; they make mouths at me; they wag their heads; 'He trusts in the Lord; let him deliver him; let him rescue him, for he delights in him!' Yet you are he who took me from the womb; you made me trust you at my mother's breasts. On you was I cast from my birth, and from my mother's womb you have been my God."
 

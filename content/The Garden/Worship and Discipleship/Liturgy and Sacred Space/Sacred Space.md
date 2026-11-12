@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2025-06-17 14:41:01.587000-07:00
+modified: 2026-11-04T12:54:15.204-08:00
 tags:
   - 🍋Fruit
   - 😁Strongly-Agree
@@ -141,7 +141,7 @@ The physical encounter of baptism and communion bring us face to face with the H
 So we hear the call of the ancient [[Prophets]], the call to enter the presence of the Almighty with awe.  If we take this reality seriously, it changes things. As we meet every Sunday as God’s people, gathered in God’s space.  We step before the throne to meet Him and hear His words to us. The ethereal audience with the Alpha and the Omega is ours every Sunday. 
 This truth is profound. 
 
-Yet we cannot relegate sacred space only to the [[Sanctuary]], leaving it behind as if the tabernacle still stands. Rather, as we hear the call of the prophet to tremble, the words of Jesus come next: “follow me.” Jesus takes us by the hand to follow Him, to take the love, the grace, the very presence of God and to bring it with us out into all the normal everyday spaces we step into. 
+Yet we cannot relegate sacred space only to the Sanctuary, leaving it behind as if the tabernacle still stands. Rather, as we hear the call of the prophet to tremble, the words of Jesus come next: “follow me.” Jesus takes us by the hand to follow Him, to take the love, the grace, the very presence of God and to bring it with us out into all the normal everyday spaces we step into. 
 
 As we continue to ponder the implications of these realities, questions for further thought start to bubble to the surface.  How do you design spaces under your care? For example, how does the reality of sacred space adjust the way you treat your living room? What motivates the places you find comfortable? Is Jesus calling you into a new place - an uncomfortable space? What would that look like? How do we take seriously the presence of God throughout our daily life?  
 

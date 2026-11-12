@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-09-08
-modified: 2026-10-07T14:43:20.767-07:00
+modified: 2026-11-04T12:53:31.638-08:00
 tags:
   - 😁Strongly-Agree
   - 🟢Conviction
@@ -12,7 +12,7 @@ tags:
 
 ---
 
-Larger source list: [[Annotated Bibliography in Rhetoric and Memory]]
+Larger source list: [[Rhetoric and Memory Annotated Bibliography]]
 
 Similar notes:
 [[Memorizing the Psalms]]
@@ -28,28 +28,28 @@ This project can be summarized very briefly: Figure out how to memorize the whol
 
 In Seminary, Dr. Joel Elowsky introduced me to the _Letter to Marcellinus_ by Athanasius. It was in those pages that I first began to think about the deep interconnectedness of the Psalms. Soon after, Dr. Timothy Saleska taught me about the poetic depth and beauty woven with in their every line and syllable. Both impressed on me a deep admiration for the Psalms even in their seemingly unattainable complexity. For years after that, I read the Psalms on and off until, rather by accident, I began this project.
 
-I have always been someone who has disliked memorization. In school it was boring and repetitive. Not to mention it can quickly become overwhelming and disappointing. There is not experience worse than spending hours repeating something to only have it fly away the second you need it.
+I have always been someone who has disliked memorization. In school it was boring and repetitive. Not to mention it can quickly become overwhelming and disappointing. There is no experience worse than spending hours repeating something to only have it fly away the second you need it.
 
 And so it was with a great amount of bewildered curiosity that I heard the Storyteller Martin Shaw describe memorizing the entirety of Homer's Odyssey. He described how retelling the whole story does not just take a few hours but multiple days! That kind of scale just boggled my imagination. Yet this was a living breathing human, not some figure locked in the halls of history. How was it possible?
 
 It began to make me think of similarly nonchalant mentions of memorizing the Psalms. For example, the Second Council of Nicaea's (787 AD) plainly required memorization on this scale:
 “Candidates for a bishop’s orders must know the Psalter by heart and must have read thoroughly, not cursorily, all the sacred Scriptures.”[^1] Or how about according to the Rule of Rerreolus, not just bishops,  but all monks were required to memorize the whole book of Psalms. This process was not described as spectacular but one of regular practice: "This task'...commonly took two to three years, though gifted individuals could manage it in six months.'"[^2] Or what about Luther's opinion that the whole book of Psalms is really just: "one little book"[^3] We live in a time when these living and past attitudes toward memory seem increasingly baffling to a world that moves at a machine pace.
 
-In an average conversation today, the Psalms are far from "one little book" anymore. More often than not, they are a kind of cryptic heap of songs and poetry. My admiration for them in seminary helped me have an impression of their power and beauty. Yet how can one fully bring those strong words into the everyday moments of life if they do not accompany us in memory? Afterall, the last thing anyone wants to do during moments of distress is stop and page through a book. Therefore, the Psalms and memory became a dual project of mine. I was very naive beginning this journey, thinking that there must be a clear path marked somewhere. As I have come to find out "clear" is somewhat of a relative term in this context. There is however a path, but it has become much overgrown and seldom trod in recent history.  This project is but a beginning in clearing some of that brush away to show the path to treasuring God's word in living memory, rather than the dreaded bludgeoning of rote memorization.
+In an average conversation today, the Psalms are far from "one little book" anymore. More often than not, they are a kind of cryptic heap of songs and poetry. My admiration for them in seminary helped me have an impression of their power and beauty. Yet how can one fully bring those strong words into the everyday moments of life if they do not accompany us in memory? Afterall, the last thing anyone wants to do during moments of distress is stop and page through a book. Therefore, the Psalms and memory became a dual project of mine. I was very naive beginning this journey, thinking that there must be a clear path marked somewhere. As I have come to find out "clear" is somewhat of a relative term in this context. There are, it seems, many paths that have become much overgrown and seldom trod in recent history.  This project is but a beginning in clearing some of that brush away to show the path to treasuring God's word in living memory, rather than the dreaded bludgeoning of rote memorization.
 
 # Brief Historical Overview
 
-As we begin thinking about the prospect of retaining a full book of Scripture in memory - especially one with such variety and complexity - it has become increasingly apparent to me that our modern presuppositions and resources on memory are wholly insufficient for such a task. Just search "how to memorize scripture" or something similar and you will get loads of tips and tricks. But most advise is piecemeal and aimed at memorizing short verses in what ends up being a haphazard approach.
+As we begin thinking about the prospect of retaining a full book of Scripture in memory - especially one with such variety and complexity - it has become increasingly apparent to me that our modern presuppositions and resources on memory are wholly insufficient for such a task. Just search "how to memorize scripture" or something similar and you will get loads of tips and tricks. But most advise is piecemeal and aimed at memorizing short verses in what ends up being a haphazard approach. Or if you pick up a more modern memory improvement book you will be greeted with an overwhelming array of methods and systems all claiming to be the best combination of science, history and pizazz.... or something along those lines.
 
-The closest guide in existence I have been able to find is [How to Memorize Scripture: 7 Proven Approaches](https://www.magneticmemorymethod.com/how-to-memorize-scripture/) by Anthony Metivier. I have learned a lot from his material online. However, I will warn that he is a proponent of "demystified" hermetic memory methods (which we will explain below). The main warning to be had about this is that he does not view Scripture as the sole source of truth. This belief is obviously directly contrary to the major aim of this project. And as I have learned in my research up to this point, the line between neutral practices and philosophical assumptions can get very narrow and fuzzy the farther you press into the subject of memory. Clearly, this should be enough to warrant careful filter of any advice we may receive from him or other memory experts. For as Jesus warns: "what will it profit a man if he gains the whole world and forfeits his soul?" - Matthew 16:26
+The closest guides in existence I have been able to find are [How to Memorize Scripture: 7 Proven Approaches](https://www.magneticmemorymethod.com/how-to-memorize-scripture/) by Anthony Metivier. Or [Memorize the Bible! The Comprehensive Guide to Memorizing Bible Verses, Facts and More!](https://www.smashwords.com/books/311295) by Blair Kasfeldt. I have learned a lot from both of their material online and in print. They will walk you through a variety of methods and techniques in a way you can get started with right away. If you would like very practical and applicable advice I would suggest you go and read them both now. However, the difficulty that I have run into with their's and many other memory advice is that a random collection of memory tools does not first equip you with an understanding of what these techniques are, or what they are trying to do, to harness your memory. Without that understanding, it is easy to approach them as a kind of formulaic incantation that is meant to magically keep things in your mind. This is very inflexible and unhelpful in the long run . Not to mention, as I have learned in my research up to this point, the line between neutral practices and philosophical assumptions can get very narrow and fuzzy the farther you press into the subject of memory. Therefore it is helpful to see how approaches to memory have changed over time as we begin.
 
 The primary source for this brief overview is Francis Yates _The Art of Memory_ which has been immensely helpful in orienting me to the overall flow of history as it surrounds the practices and attitudes toward memory across time.  Here is a short synopsis as it surrounds the Reformation and consequently comes down to us.
 
-## Memory in Classical Greco-Latin Writers
+## Memory in Classical Greco-Roman Writers
 
-Memory as a subject finds its source in western literature all the way back around the time of Christ within the context of the Roman Empire. There are three writings still in existence that are the core sources for almost all writers on memory who follow:
+Memory as a subject finds its source in western literature all the way back around the time of Christ within the context of the Roman Empire. Aristotle and Plato both think and write about memory. But there are three writings still in existence that formed the core sources for almost all writers on memory who follow:
 
-- Quintilian's [_Institutio Oratoria_](Quintilianc95-InstitutioOratoria_Reprint.pdf). Written circa 95 AC. Directly recommended in a letter from Luther.
+- Quintilian's [_Institutio Oratoria_](Quintilianc95-InstitutioOratoria_Reprint.pdf). Written circa 95 AC. Lost for most of the Medieval age and rediscovered during the Renaissance. It is directly recommended in a letter from Luther.
 - Cicero's _De Oratore_. Written in 55 BC. Long considered the gold standard of education in antiquity.
 - _Rhetorica ad Herennium_ (Anonymous Author). Written circa 80 BC. Falsely attributed as Cicero's second work on education in the middle ages. Making it a highly valued text for many centuries.
 
@@ -57,13 +57,13 @@ In these sources, memory is nested within the trivium (Grammar, Logic, and Rheto
 
 ## Memory Coming out of the Medieval Age and into the Reformation
 
-During the Medieval age, memory continued to be treated as a part of Rhetoric (speaking well and persuasively) but also began to be merged with Aristotelian and Platonic Philosophy (a clear example of this being in the works of Thomas Aquinas). The end result of this was that memory in Scholasticism became tightly tied to works based righteousness. The most important things you could memorize were long lists of virtues and vices to avoid hell and get into heaven. Memory itself was seen as a part of practicing the virtue prudence. Dominican preaching carried this understanding out to the people all the way up until Luther's day. In this style of preaching, the sermon was all about a virtue to follow or a vice to avoid with the message of Scripture used more like a secondary, rather than primary, source. [^4]  Luther was clear in his _Disputation Against Scholastic Theology_ what he thinks about these influences: "Indeed, no one can become a theologian unless he becomes one without Aristotle..... It would have been better for the church if Porphyrus with his universals had not been born for the use of theologians."[^5] The primary problem being that all this philosophy and focus on virtues and vices distract from (and for many replaced) the core Gospel message.
+During the Medieval age, memory continued to be treated as a part of Rhetoric (speaking well and persuasively) but also began to be merged with Aristotelian, Platonic, and other Greek Philosophy (a clear example of this being in the works of Thomas Aquinas). The end result of this was that memory in Scholasticism became tightly tied to works based righteousness. The most important things you could memorize were long lists of virtues and vices to avoid hell and get into heaven. Memory itself was seen as a part of practicing the virtue prudence. Dominican preaching carried this understanding out to the people all the way up until Luther's day. In this style of preaching, the sermon was all about a virtue to follow or a vice to avoid with the message of Scripture used more like a secondary, rather than primary, source. [^4]  Luther was clear in his _Disputation Against Scholastic Theology_ what he thinks about these influences: "Indeed, no one can become a theologian unless he becomes one without Aristotle..... It would have been better for the church if Porphyrus with his universals had not been born for the use of theologians."[^5] The primary problem being that all this philosophy and focus on virtues and vices distract from (and for many replaced) the core Gospel message. In this context, memory became a source of self-salvation.
 
 ## Memory During the Reformation and Renaissance
 
-During and after the Reformation, memory was treated in two distinct ways by Renaissance Humanists (many of whom were Lutheran) and Hermeticists.
+Things changed drastically during the Reformation and Renaissance that ran side by side in many ways. During this time memory was treated in two distinct ways by Renaissance Humanists (many of whom were Lutheran) and Hermeticists.
 
-The Hermeticists' interest in memory went hand in hand with an interest in Egyptian mystery cults, alchemy, astrology, and magic. Leading to neoplatonic and occultic "arts" of memory like the memory theater of Guilio Camillo (1480-1544), or the memory seals of Giordano Bruno (1548-1600). The basic goal of these systems was to reach some form of divine enlightenment through holding a representation of the cosmos within memory. Interestingly, earlier systems of memory along these same magical lines were condemned even by scholastics like Thomas Aquinas himself![^6]
+The Hermeticists' interest in memory went hand in hand with an interest in reviving Egyptian mystery cults, alchemy, astrology, and magic. Leading to Neo-Platonic and Occultic "arts" of memory like the memory theater of Guilio Camillo (1480-1544), or the memory seals of Giordano Bruno (1548-1600). The basic goal of these systems was to reach some form of divine enlightenment through holding a representation of the cosmos within memory. This basically took the self-salvation aspects of memory found in Scholasticism and added many layers of grand sounding esoteric ideas. Interestingly, earlier systems of memory along these same magical lines were condemned even by Scholastics like Thomas Aquinas himself![^6]
 
 Around the same time as the "art" of memory was being taken in a clearly dangerous direction in the 1500 to 1600s by the Hermeticists, Philip Melanchthon (1497-1560) began walking down the same path as his contemporary Petra Ramus (1515-1572) to absorb memory into the practical categorical logic of Renaissance humanism. The convoluted Aristotelian syllogistic logic was for the most part discarded and classical memory methods were sidelined. This resulted in a simplified and unified view of logic with memory absorbed within it. This major change shifted from viewing memory as a separate skill and mental faculty (as a part of Rhetoric) to treating it as a "side-effect" of sound reason and organization during study (moving it to belonging to Logic). This short memory formula of Erasmus is very indicative of the larger shift:
 "Although I do not deny that memory is aided by 'places' and 'images,' nevertheless the best memory is based on three things above all: understanding, system, and care."[^18]
@@ -72,7 +72,7 @@ We see that the classical 'places' and 'images' are not rejected out of hand, bu
 
 To summarize, for the Renaissance Humanists, the basic process of remembering was no longer its own art but was a natural side-effect of carefully organizing and categorizing the thing to be learned according to a clear method. Encyclopedias became one example of this way of "remembering."
 
-This logical-memory approach continued to find sympathy in many Lutheran circles through high Lutheran Orthodoxy (1580 to late 1600s). This increasingly lead to a general distancing from any kind of explicit treatment of memory as a stand alone subject. Ramist influences continued to push some Lutherans toward complete reliance on simplified categorical logic to the point of full blown Rationalism.  Much more research is needed in this area. But it seems that the use of commonplace books and general promotion of "method" by Melanchthon (in works such as his _Loci Communes_) and later prominent Lutherans (such as Chemnitz's _Loci Theologici_ or Johann Gerhard's _Method of Theological Study_) all descend from the humanist's logical-memory shift. If this does indeed hold up under closer scrutiny, that means method and theological loci represent the location of memory and how it was trained by Lutherans during that time.
+This logical-memory approach continued to find sympathy in many Lutheran circles through high Lutheran Orthodoxy (1580 to late 1600s). This increasingly led to a general distancing from any kind of explicit treatment of memory as a stand alone subject. Ramist influences continued to push some Lutherans toward complete reliance on simplified categorical logic to the point of full blown Rationalism.  Much more research is needed in this area. But it seems that the use of commonplace books and general promotion of "method" by Melanchthon (in works such as his _Loci Communes_) and later prominent Lutherans (such as Chemnitz's _Loci Theologici_ or Johann Gerhard's _Method of Theological Study_) all descend from the humanist's logical-memory shift. If this does indeed hold up under closer scrutiny, that means method and theological loci represent the location of memory and how it was trained by Lutherans during that time.
 
 During this same period, memory as a stand alone subject gets taken up by Descarte (1596-1650) in the generally Ramist/Rationalist strain with some classical influences and Francis Bacon (1561-1626) with a bit of an amalgamation of Classical, Scholastic, Rationalist influences. Both move forward forms of early scientific perspectives. They discuss memory as a strictly utilitarian tool to be used for research and learning. In this way memory is further cemented as being a subsidiary of the larger goals of learning and logic. Basically meaning that knowledge on the whole is the primary goal with personal memory being merely a means to that more grand end. Little by little we can see how memory becomes separated from devotional and personal uses and turned into a cold utilitarian implement.
 
@@ -82,15 +82,15 @@ Trying to avoid getting into too many weeds, we then come to C.F.W. Walther (181
 
 ## Memory up to Present Time
 
-Continuing to trace the treatment of memory up through the enlightenment, industrial revolution, and beyond would no doubt continue to help us see the reason memory as a stand alone subject has fallen into such disuse or confusion today. However, that kind of survey is best saved for another setting. The purpose of this project is far more practical. We have seen enough history to have an appreciation for the variety and complexity of this subject and how it has often been tied quite closely with underling pedagogical and philosophical commitments.
+Continuing to trace the treatment of memory up through the Enlightenment, Industrial Revolution, and beyond would no doubt continue to help us see how memory as a subject manages to be deeply enmeshed with the prevailing philosophies of each time period. There is something about the deep internal nature of memory that seems to place it very close to our most fundamental ideas about how humans and the world work. However, that kind of survey is best saved for another setting. The purpose of this project is far more practical. We have seen enough history to have an appreciation for the variety and complexity of this subject and how it has often been tied quite closely with underling pedagogical and philosophical commitments.
 
-Where do we go from here?
+So where do we go from here?
 
 If you desire to continue down the historical road, you can consult helpful resources to get you started like:
 
 - _The Art of Memory_ by Francis Yates
 - _Mnemonics in History and Applicability in Catechesis_ by Blair Kasfeldt[^8]
-  Within Lutheranism, memory seems to surface most readily around the subjects of preaching and catechesis. Therefore making historical writings on those subjects profitable places to begin as well.
+- Additionally, within Lutheranism, memory seems to surface most readily around the subjects of preaching and catechesis. Therefore making historical writings on those subjects profitable places to begin as well.
 
 Let us, however, be content with this background and move on to framing the project at hand.
 
@@ -106,18 +106,23 @@ Therefore, this project does not set out to assemble any grand philosophy or the
 
 What follows is partially a journal, research notes, and an invitation, to begin to rethink the way we treat our memory in teaching and studying Scripture. In a world ever more flooded with distractions and noise, our understanding and practice of memory has become a storehouse collapsing in on itself. May we learn how to treasure up the word of God once again.
 
-Proverbs 7:1,3
-
-> My son, keep my words and treasure up my commandments... write them on the tablet of your heart.
+> My son, keep my words and treasure up my commandments... write them on the tablet of your heart. - Proverbs 7:1,3
 
 # Where to Begin?
 
 The question of how to get started with a project of this scale, with a complex history to boot, has led me through my fair share of false starts. A whole mountain of books could be written about history and potential approaches alone. Therefore, in order to avoid analysis paralysis, we will restate the goal of this project once again: Figure out how to memorize the whole book of Psalms.
 
-In order to actually accomplish this, we will narrow our focus to a few trustworthy sources to help sketch the path toward our goal. Let us start with Luther who by his own account accomplished memorizing far more than just the Psalms by the year 1519 (which makes him 36 years old): "I had then already read and taught the sacred Scriptures most diligently privately and publicly for seven years, so that I knew them nearly all by memory."[^10]
+In order to actually accomplish this, we will narrow our focus to a few trustworthy sources to help sketch the path toward our goal. Let us start with Luther who by his own account accomplished memorizing far more than just the Psalms by the year 1519 (which makes him 36 years old): "I had then already read and taught the sacred Scriptures most diligently privately and publicly for seven years, so that I knew them nearly all by memory."[^10]  Below is a picture from Luther's beloved Psalter. A first clue for us is quite clear, Luther did much more than passively read.
+![[The Library/Images/Picture of Luther's Psalter.jpg]]
+[^19]
 
-Interestingly, in a letter from Luther to Spalatin (dated that same year) we get a clue that Luther did not accomplish this completely through some mystical memory, or force of will. He has read and approves of one of the classical sources that discuss memory techniques:
+Interestingly, in a letter from Luther to Spalatin (dated that same year) we get another clue that Luther did not accomplish this completely through some mystical memory, or force of will. He has read and approves of one of the classical sources that discuss memory techniques:
 "Secondly, if both Quintilian and Aristotle cannot be read on natural history, it is better to omit Aristotle, especially as Pliny will easily supply his place. Quintilian is the only author who will make the best youths, or rather men. But above all I beg that whether Fach or Hess is made teacher of this subject, at least they should have the same method. For myself, I prefer Quintilian to almost all authors, because, while instructing, he also teaches eloquence; that is, he teaches the subject and style most happily. Everything else is all right. Farewell."[^11]
+
+This gives us two places to start:
+
+1. Large scale memorization can be aided by active reading and note taking.
+2. Quintilian is a trusted source for someone who accomplished our goal.
 
 We will therefore limit ourselves to thoroughly acquainting ourselves with what Quintilian has to say about learning and memory. He will be our initial guide into this subject as we seek to reclaim an understanding of how to train memory and memorize at scale.
 
@@ -141,6 +146,9 @@ Talk through using Luther and Athanasius as helps in how to put things together.
 Psalms as special focus on remembering and forgetting:
 "83 times in the Book of Psalms"[^12]
 why the Psalter - Luther and many other's recommendation of it
+
+interesting that the Hugh of St. Victor specifically used on Psalms
+[Hugh of St. Victor's Memory Grid System: a Quick Rundown - #4 by thinkaboutthebible - General Memory Chat - Art of Memory Forum](https://forum.artofmemory.com/t/hugh-of-st-victors-memory-grid-system-a-quick-rundown/37903/4)
 
 # Let's Finally be Practical
 
@@ -230,7 +238,7 @@ Palace and Images
 
 # The Industrious Memory According to Quintilian
 
-[[Page Palace]]
+[[Core Memory Principles]]
 rules and exercises
 different from rote note the key things that make it more functional
 
@@ -509,3 +517,5 @@ Quintilian style page palace with Luther's Psalm fingerprinting
 [^17]:
 
 [^18]: Korcok Lutheran Education p. 30.
+
+[^19]: Luther's Auslegung from [Psalm 6](https://de.wikipedia.org/wiki/Psalm_6 "Psalm 6") in Wolfenbütteler Psalter from [Wikipedia](https://de.wikipedia.org/wiki/Wolfenb%C3%BCtteler_Psalter#/media/Datei:Wolfenbuetteler_Psalter_Auslegung_zu_Psalm_6_von_Martin_Luther_\(Herzog_August_Bibliothek\).jpg)

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-10-22
-modified: 2026-10-08T10:36:15.355-07:00
+modified: 2026-11-12T14:34:27.526-08:00
 tags:
   - 😁Strongly-Agree
   - 📝Essay
@@ -27,7 +27,7 @@ Similar Notes:\
 [Religion of Technology](Religion%20of%20Technology.md)
 [Principles for Working with Tech Tools](Principles%20for%20Working%20with%20Tech%20Tools.md)
 [Soundbite Culture](Soundbite%20Culture.md)\
-[Notes - AI and the Problem of Knowledge Collapse](Notes%20-%20AI%20and%20the%20Problem%20of%20Knowledge%20Collapse)
+[AI and the Problem of Knowledge Collapse](AI%20and%20the%20Problem%20of%20Knowledge%20Collapse.md)
 [[A Holistic versus Mechanistic Perspective]]
 [[Ritual Technology]]
 
@@ -45,51 +45,10 @@ Similar Notes:\
 >
 > - Page 14-I love how you meditate on the metaphor that you want us to think about. You are echoing Jonathan Haidt in stating that a metaphor directs your thinking in certain ways and leads you to ask certain questions that you would not otherwise ask. That’s very good.
 
-> [!help] Pending Feedback from Alan Safahi to improve this Essay
-> What landed hardest: your move from a "primary driver" anthropology to the nephesh of Genesis 2 is exactly the ground I think we have to stand on. The moment we define a human by a single capability, reason, desire, even the body, we hand the machines a scoreboard we cannot win. The living frog beside the dissected one is that whole argument in one image, and the Athanasius section is where the essay stops defending and starts sounding like good news.
->
-> One thing I would add, since it is where my book leans. You anchor in Genesis 2, what we are made of. I would set Genesis 1:27 right beside it, whose image we bear. Genesis 2 tells a reader they are not a machine. Genesis 1:27 tells them why they cannot be out-classed: the worth was never in the ability, it was given, and no capable machine can lower the worth of the person holding it. Your "whole nephesh" and "image bearer" answer that fear better together than either does alone.
->
-> Beyond the essay, two things. Where are you thinking of running this? If you are open to it, I would love to feature it on the SoapBox blog as a guest piece from Pastor Brenden once you are happy with the final, and push it through our channels so it reaches the leaders who need it. Whole or as a focused excerpt, your call. And this reads like the spine of something longer, is there a book in it?
-
-> [!help] Pending Feedback from Jim Marriott to improve this Essay
+> [!help] Pending Feedback from Dr. Jim Marriott to improve this Essay
 > I enjoyed reading this, and you make some really excellent points.  I love the turn to nephesh—I haven't seen anyone do this before, and I think it is helpful.  If you wrote a "part 4," I'd love to see you explicitly apply this to the AI conundrum of part 1.
 >
 > I also don't think your critique of Smith cuts as deeps as you think.  You don't spend much time on it, but I'm not sure he is quite making the compartmentalized argument that you are reading.  If you were going to publish this, you'd want to do a bit more work on that, I think.  I read lots of people trying to critique Smith, but only a few do it well.  Have you read Will Fredstrom's article on taking Smith to Lutheran Church?  He does a good job with this.
-
-# TODO Split argumentation and goals of essays
-
-- Creature among machines - against mechanistic reductionism pointing
-- Creature among things - against techno-Platonism, dualism, and techno-hedonism
-- Creature Out of Dirt and Breath - final push to a full look at nephesh and how that functions as a foundational perspective below mechanism and pushes out Platonism. being is both physical and spiritual. living in limit and with purpose for life and beauty.
-
-we have the double poison:
-
-Mechanistic perspective seems to be an outgrowth of earlier logic obsessed understandings of the world like the Aristotelian syllogisms of Scholasticism or the Ridged logic trees of Ramism. When the mechanism becomes the source of truth things have gone subtly and maliciously wrong. Because the unconstrained mechanics will immediately start to drift away from God as the source of truth into human contrived and constructed systems of truth.
-Basic assumption is that you can know the core or substance of a thing by its mechanics. Practically this is the you know them by their actions. While true this is still incomplete.
-i
-I contend that basically goes to epistemology and the nature of knowing. There are then two core ways to know through the actions of the world that can be studied and codified into the mechanisms we assume. or the revelation of God
-
-In reducing our understanding to the mechanics, the substance has shifted out from under our feet.
-
-techno-Platonism and dualism that ends up feeding into a kind of techno-hedonism
-
-I think I need to do some research on Aristotle's Categories and how he defines substances and if that is a kind of trojan horse that lies beneath the mechanistic perspective. [Substance (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/substance/)
-
-because at it's core the nephesh argument is an argument of substance out of which can flow a logical and mechanical understanding of the world. So I guess what I am really after here is a more grounded philosophy of the nature of the world and how humans as nephesh understand and act because of that. Why am i like this....
-
-Nephesh is the substantive and foundational nature of being human upon which all other frameworks, and understandings of the self should be based.
-
-Nephesh is - anti-platonic and dualistic, is substantive over mechanistic, yet it is also not empirically bound
-
-Therefore it addresses three core distortions of the machine world that have been absorbed into many of our self understandings:
-
-- Techno-Platonism and the dualistic ideal of comfort and entertainment
-- Mechanistic reductionism and self understanding as we are little more than what we or produce. is replaced with a foundational picture of the self based on being and not only doing. this is in opposition to you are what you love. you are what you have been created. love comes out of who you are which is exactly why baptism is a death of the old man and a resurrection of the new. have quotes from taking smith to Lutheran church
-- Life and Existence derived directly from God. this disqualifies humanly devised mechanisms from having true life no matter how good at imitating it we may get. If we still in spite of this think its a good idea to try to animate things then that work has clearly stepped into occultic territory. example of the renaissance revival of the Egyptian idea of animating statues with demonic influences.
-
-Athanasius - De Incarnatione, Chapter 4–5
-The core passage where Athanasius outlines this ontology of sin as "un-creating" or reverting to non-existence is in Section 4, Paragraphs 4–5:
 
 # Introduction
 
@@ -152,8 +111,7 @@ Yet the world we live in does not lend itself as easily as ages past to clean an
 
 While such a sure perspective is no doubt attractive, they completely fail to paint a livable picture of what it means to be human. The world trauma of both great wars underlined in no uncertain terms the fragility and double nature of human discovery, reason, and power.
 
-The fluidity of the postmodern response to this has continued to place humans in an equally vulnerable position as we enter another age. As we see evidenced by the continued fracturing and polarizing atmosphere of the world. Afterall, the lose of any sense of universal truth leaves the question of what makes us human completely unanswerable.  What is left is unending subjectivity and inner chaos that has become characteristic of many.
-
+The fluidity of the postmodern response to this has continued to place humans in an equally vulnerable position as we enter another age. As we see evidenced by the continued fracturing and polarizing atmosphere of the world. Afterall, the lose of any sense of universal truth leaves the question of what makes us human completely unanswerable.  What is left is unending subjectivity and inner chaos that has become characteristic of many.\
 However, the mechanistic perspective has continued its crawl in the background emerging out of theory and science fiction into the global systems we live within today. All these systems promising more and better "life," but what kind of life is actually being achieved? To truly distinguish ourselves as creatures rather than machines we cannot rely on the same underlying perspective that has delivered us to this time in history in the first place!
 
 Further thoughts on this can be found in: [[Making Sense of Our Moment in History]] and [[Emerging (Reemerging) World Pictures]] 
@@ -180,19 +138,15 @@ What if breaking humans down into composite parts, or obsessing over the innerwo
 
 # What Makes Me Human?
 
-Past attempts look as unique mechanics
-
-we need something deeper than that
-
 This is a question that has been looking for an answer since sin shattered the human creature. Yet it is a question that observes a kind of universal need (at some level) to explain and explore the constitution of our human experience. Which is ironic since every one of us experiences being human every single day. Yet defining ourselves is maddeningly complex - and simple - all at the same time.
 
 This seems to explain the main move many schools of thought make in describing the human creature. Rather than take on the impossible task of explaining all facets of humanity, why not seek after what makes us unique? Since after all, we do share many commonalities with animals. Why not narrow the search? 
 
-In this quest, many seats of humanity's core have been elucidated. The Platonic soul trumping the evil flesh. The Enlightenment mind overcoming lesser superstitions and emotions. The Romantic’s love and self-conviction burning a true path through conventions and restrictions. The Pietist’s reliance on a holy attitude and way of life. The Hedonist's surrender to any and every bodily urge. The list goes on and has filled many books and lectures. Yet, no matter the school, all attempts to describe humanity in this way seek to find a primary mechanism around which to build a perspective of humanity.   
+In this quest, many seats of humanity's core have been elucidated. The Platonic soul trumping the evil flesh. The Aristotelian structure of humanity as a "mixed substance" driven by the rational mind. The Enlightenment mind overcoming lesser superstitions and emotions. The Romantic’s love and self-conviction burning a true path through conventions and restrictions. The Pietist’s reliance on a holy attitude and way of life. The Hedonist's surrender to any and every bodily urge. The list goes on and has filled many books and lectures. Yet, no matter the school, all attempts to describe humanity in this way seek to find a primary mechanism around which to build a perspective of humanity.   
 
 ## A Human Essence?
 
-Modern attempts at addressing our humanity have all come from an underlying mechanistic perspective.
+Modern attempts at addressing our humanity have all come from an underlying mechanistic (and largely Aristotelian) perspective.
 
 To get a sense of this variety and commonality, let us walk through three examples. The first of which is the famous philosophy of René Descartes.  “I think, therefore I am.” This ubiquitous phrase cleanly sums up his reliance on human reason as the core of being.[^3]
 
@@ -202,7 +156,7 @@ Finally, the work of James K. A. Smith pushes for a more expansive model. Yet st
 
 As can be seen, despite their differences, all of these perspectives attempt to organize the human creature around a singular center of gravity. While both Senn and Smith are concerned to avoid the reductionism of other philosophies, they nonetheless still come back to locating the human creature within a basic ability or activity that "makes us tick.”
 
-This no doubt offers a cleaner framework and sense of security by narrowing one’s philosophical focus. However, they still suffer from the inability to adequately address the true complexities of life. In other words, the major problem with these approaches is found in their constriction of definition. In attempting to find a conceptually sound and reasonable framework, each perspective more or less jettisons unhelpful aspects of the human person. Descartes disposes of all but reason, Senn more or less diminishes any “unembodied” elements of a person, and Smith is almost there but still dismisses much of the complexity between human reason, emotion, etc. in favor of placing desire as the primary driver. 
+This no doubt offers a cleaner framework and sense of security by narrowing one’s philosophical focus. However, they still suffer from the inability to adequately address the true complexities of life. In other words, the major problem with these approaches is found in their constriction of definition. In attempting to find a conceptually sound and reasonable framework, each perspective more or less jettisons unhelpful aspects of the human person. Descartes disposes of all but reason, Senn more or less diminishes any “unembodied” elements of a person, and Smith is almost there but still dismisses much of the complexity between human reason, emotion, will, etc. in favor of placing desire as the primary driver. 
 
 ## A Costly Oversimplification
 
@@ -248,13 +202,13 @@ Scripture uses a variety of metaphors and images to describe humans and our rela
 
 This picture puts forward a simple yet deeply engaging picture of what makes up a human being.
 
-Dust is formed and shaped, twisted and spun by the Hands of God into a clay jar. Into this empty vessel God then breaths His Spirit of life. Together this clay jar full of spirit breath becomes a Living Creature, or in Hebrew a "Nephesh."
+Dust is formed and shaped, twisted and spun by the Hands of God into a clay jar. Into this vessel God then breaths His Spirit of life. Together this clay jar full of spirit breath becomes a Living Creature, or in Hebrew a "Nephesh."
 
-This pictures humanity as made up of two foundational elements: dust and breath. Both of which are brought together by the power of the Creator to make a full living nephesh.
+Yet a fine distinction must be made here. The nephesh metaphor of jar and breath is not the same as the more easily pictured "container metaphor." Rather than thinking in terms of a container and its contents, I believe that a more faithful rendering of this metaphor is closer to a drawn shape and the negative space it encloses. Or take our physical lungs and the air that fills them. Both of these examples help us picture the deeply interrelated dependence of body and spirit as they come together to form us as a human nephesh.
 
 ### The Breath of the Spirit
 
-The word breath, breath of life, and Spirit are all the same Hebrew word:  Ruah רוּח. This continuity ties together many aspects of the creation stories in Genesis 1 and 2. The hovering Spirit over the uncreated waters, God breathing life into all creatures, as well as into human beings are all brought about by this same Spirit. In short, all the work of the Spirit and God's breath of life hold together in the same person of the Trinity.
+Let us examine this more closely, the word breath, breath of life, and Spirit are all the same Hebrew word:  Ruah רוּח. This continuity ties together many aspects of the creation stories in Genesis 1 and 2. The hovering Spirit over the uncreated waters, God breathing life into all creatures, as well as into human beings are all brought about by this same Spirit. In short, all the work of the Spirit and God's breath of life hold together in the same person of the Trinity.
 
 This speaks to a profoundly simple connection point between our human constitution and God. Breathing is a profoundly normal, ordinary, and physical thing, yet it is also the constant reminder of where our life comes from and how close God's sustaining hand dwells with us. For all the complexity and inner depths of our inner being, our spirits are first identified in the simple act of breathing. When breathing stops, so does our life.
 
@@ -265,14 +219,14 @@ This shift should change our approach to God entirely. Rather than being sucked 
 
 ### Clay in the Hands of the Potter
 
-Now that we have briefly addressed the breath, next is the dirt. An aspect we should seek to remember as our frame:
+Next is the dirt. An aspect we should seek to remember as our frame:
 
 > [!quote] Psalm 103:13-14 (ESV)
 > As a father shows compassion to his children, so the Lord shows compassion to those who fear Him. For He knows our frame; He remembers that we are dust.
 
-This is the second basic reality of what it is to be human. We are an earthen vessel formed in the hands or our maker. It is right for us to confess with Abraham: "I who am but dust and ashes"(Gen 18:27, ESV). That remembrance of our earthen nature is much more than an acknowledgment of our mortality. It is the proper positioning of ourselves within God's created order. Until I am willing to admit that I am a mud man, I will always invent grand pictures of what makes me human apart from the power of God.
+This is the second basic reality of what it is to be human. We are an earthen vessel formed in the hands of our maker. It is right for us to confess with Abraham: "I who am but dust and ashes"(Gen 18:27, ESV). This remembrance of our earthen nature is much more than an acknowledgment of our mortality. It is the proper positioning of ourselves within God's created order. Until I am willing to admit that I am a mud man, I will always invent grand pictures of what makes me human apart from the power of God.
 
-The verb of Genesis 2:7 "to form" continues this picture of a potter forming clay. This same human self-understanding then spills throughout all the pages of Scripture. Born out in places like the words of Isaiah:
+Even the verb of Genesis 2:7 "to form" continues this picture of a potter forming clay. From there this same human self-understanding then spills throughout all the pages of Scripture. Born out in places like the words of Isaiah:
 
 > [!cite] Isaiah 64:8 (ESV)
 > O Lord, you are our Father; we are the clay, and you are our potter; we are all the work of your hand.
@@ -289,7 +243,7 @@ Further contemplations of this can be found in: [The Theology of Dirt](The%20The
 
 Many have (and no doubt will continue to) run away from this grounded nature of our being. With the influence of Platonic philosophy deep in the bones of western culture. We often assume that the basic division of the universe is between things that are material and immaterial. Applied to humans this often means thinking in terms of our Body (material) and Soul (immaterial). This distinction often gets forces onto biblical descriptions of the world and humanity without much argument. It is also read into biblical texts that sounds similar enough. One example is Colossians 2:11 when Paul talks about putting off the flesh. This is then taken as a description of getting rid of the body. Rather than keeping it in its immediate context of describing our baptismal life in Christ.
 
-Another place Plato creeps into our reading of Scripture is within the Psalms. We already ran into our nephesh (נֶ֫פֶשׁ) in Gen 2:7. But in the Psalms it occurs an additional 144 times over 68 Psalms (that is a decent chunk of 150). Out of those occurrences the ESV translates nephesh as soul 95 times (the rest being things like "me," "I," or "life," etc.). Yet how easily the immaterial soul of Plato gets slapped into these verses rather than thinking of our mud and breath!  Think about the difference this distinction makes in just one example:
+Another place Plato creeps into our reading of Scripture is within the Psalms. We already ran into our nephesh (נֶ֫פֶשׁ) in Gen 2:7. But in the Psalms it occurs an additional 144 times throughout over 68 Psalms (a decent chunk of 150). Out of those occurrences the ESV translates nephesh as soul 95 times (the rest being things like "me," "I," or "life," etc.). Yet how easily the immaterial soul of Plato gets slapped into these verses rather than thinking of our mud and breath!  Think about the difference this distinction makes in just one example:
 
 > [!quote] Psalm 42:1 (ESV)
 > As a deer pants for flowing streams, so pants my soul for you, O God.
@@ -342,11 +296,9 @@ The vessel perspective gives us the core picture of how Scripture teaches us to 
 
 This holds true even when considering if a human is made up of “heart, soul, mind, and strength,” or is “spirit, soul, and body. ”All of these should be brought in line to be seen as further expressions of this foundational understanding.
 
-Yet so often alternative anthropological bases belittle or disqualify this Scriptural metaphor because it does not address their chosen primary driver. For example, reason and rational thought are not the core driving principle of a spirit-filled-earthen-vessel. Yet over and over Scripture proves the insufficiency of human reason. Nor is desire put forward as a stable foundation in places like James 1:15 or Jeremiah 17:9. In fact, it is often against and in spite of the logical rejections or desires of humans that God is accomplishing the beautiful construction of His people. The third petition of the Lord's Prayer firmly roots us within the humbled orientation we should seek. But still humans cling to reason, desire, or almost anything else as the core defining attribute over and against the foundation of a vessel anthropology.
+Yet so often alternative anthropological bases belittle or disqualify this Scriptural metaphor because it does not address their chosen primary driver. For example, reason and rational thought are not the core driving principle of a spirit-filled-earthen-vessel. Yet over and over Scripture proves the insufficiency of human reason. Nor is desire put forward as a stable foundation in places like James 1:15 or Jeremiah 17:9. In fact, it is often against and in spite of the logical rejections or desires of humans that God is accomplishing the beautiful construction of His people. The third petition of the Lord's Prayer and Psalm 131 firmly roots us within the humbled orientation we should seek. But still humans cling to reason, desire, or almost anything else as the core defining attribute over and against the foundation of a vessel anthropology.
 
-Deuteronomy 6:4-9, Psalm 1 and the Psalms in general, the parables of Jesus, Romans 12:4-5, Galatians 5:22-23, 1 Peter 2:4-5, and the book of Revelation are but a handful of Scriptures that work from this foundation to continue to outline a whole host of metaphors through which to further picture the meaning and purpose of our human existence. Yet every single one of these metaphors must be connected back to the core picture of a spirit-filled-earthen-vessel. Only then can we begin to see the full and compelling perspective of Scripture. Without this core foundation, we will quickly become tossed and debased by the winds of our time. Left to always ask the question: What am I? But never find a living answer.
-
-# Living as a Nephesh (Creature) Among Machines
+Deuteronomy 6:4-9, Psalm 1, the Psalms in general, the parables of Jesus, Romans 12:4-5, Galatians 5:22-23, 1 Peter 2:4-5, and the book of Revelation are but a handful of Scriptures that work from this foundation to continue to outline a whole host of metaphors through which to further picture the meaning and purpose of our human existence. Yet every single one of these metaphors must be connected back to the core picture of a spirit-filled-earthen-vessel. Only then can we begin to see the full and compelling perspective of Scripture. Without this core foundation, we will quickly become tossed and debased by the winds of our time. Left to always ask the question: What am I? But never find a living answer.
 
 [^1]: Oliveira, A. (2017). The Exponential Nature of Technology. In The Digital Mind: How Science is Redefining Humanity (pp. 3-18). Cambridge, MA: MIT Press. Retrieved from <https://doi.org/10.7551/mitpress/9780262036030.003.0002> on 29 February 2024.
 [^2]: Oliveira, A. (2017). The Exponential Nature of Technology. In The Digital Mind: How Science is Redefining Humanity (pp. 3-18). Cambridge, MA: MIT Press. Retrieved from <https://doi.org/10.7551/mitpress/9780262036030.003.0002> on 29 February 2024.

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-05-13
-modified: 2026-05-18T10:39:07.434-07:00
+modified: 2026-11-04T13:09:13.586-08:00
 tags:
   - 😐Neutral
   - 🟡Consideration
@@ -87,7 +87,7 @@ Source article and longer explanation: [Guild Matrix and All Star Plants](https:
 Plant lists that fix nitrogen in their roots: 
 
 - [las pilitas list ](https://www.laspilitas.com/advanced/nitrogen-fixing-roots.html)
-- [calscape list]([https://www.calscape.org/myplantlist/15711]\(https://www.calscape.org/myplantlist/15711\))
+- [calscape list](https://www.calscape.org/myplantlist/15711)
 -
 
 # Rough Ideas for Back Yard Plant Guilds

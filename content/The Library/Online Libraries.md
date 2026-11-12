@@ -37,4 +37,6 @@ tags:
 
 - [PRDL | Early Modern Authors / Lutheran](https://www.prdl.org/authors.php?a_in=ALL\&era=Early%20Modern\&tradition=Lutheran) | Post-Reformation Digital Library
 
--
+# Curriculums
+
+- [For Schools — Living Faith Online Academy](https://www.faithcurriculum.org/schools/)

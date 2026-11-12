@@ -15,8 +15,7 @@ Related Notes:
 [Memorizing the Psalms](Memorizing%20the%20Psalms)\
 [[Memorizing the Lords Prayer]]
 [[Memorizing the Ten Commandments]]
-[Memory, the Things We Keep with Us](Memory,%20the%20Things%20We%20Keep%20with%20Us.md)\
-[Jack and the Magic Cellar](Jack%20and%20the%20Magic%20Cellar)
+[Memory, the Things We Keep with Us](Memory,%20the%20Things%20We%20Keep%20with%20Us.md)
 
 Reference:
 [[1--Index- Memory and Remembering - Loose Resources]]
