@@ -9,10 +9,11 @@ tags:
   - 🥾SpiritualPractices-EmbodiedLiving
 ---
 
+
 > [!Summary] The Big Idea
 > Starting to collect ideas around Sabbath and Rest and the use of time from a biblical perspective.
 
----
+****
 
 [[7.25.21 Living in the Grind]]
 

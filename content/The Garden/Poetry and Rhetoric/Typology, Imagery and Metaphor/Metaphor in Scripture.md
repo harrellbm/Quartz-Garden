@@ -9,12 +9,13 @@ tags:
   - 📃Epistle
 ---
 
----
+
+****
 
 > [!summary] The Big Idea
 > Used as OS Dec 2021. Part of a series Mediation on Scripture.
 
----
+****
 
 Continuing with our look into how we as God's people can approach scripture as more than just a book to study, or a chore to complete.  I want to take some time to talk about an important tool used throughout Scripture to communicate meaning.  This is the literary tool called metaphor.  
 
@@ -60,4 +61,4 @@ A central part of God’s story is the Gospel.  As such there are many metaphor
 
 - Christ the Way: Mediator Metaphors
 
-- I am the Door, Tree of Life\*\*
+- I am the Door, Tree of Life**

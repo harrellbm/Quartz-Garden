@@ -17,9 +17,8 @@ Related Notes:
 [[Patterns of Liturgy-The Rhythm of Life]]
 [[Foundations of Discipleship]]
 
----
-
-A preceding essay to this is [[Embodiment of Community]] within it you can find the foundations for much of what follows.
+****
+A preceding essay to this is [[Embodiment of Community]] within it you can find the foundations for much of what follows. 
 
 # Marching to Whose Drum?
 
@@ -43,7 +42,7 @@ Talk about scripture getting lip service but the rhythm or reading or not readin
 
 basic rhythm of a Christian life
 
-fuller explanation of rhythm\
+fuller explanation of rhythm  
 [Patterns of Liturgy-The Rhythm of Life](Patterns%20of%20Liturgy-The%20Rhythm%20of%20Life)
 
 Prayer as response and reliance on Our Relationship with God  and His word
@@ -61,63 +60,61 @@ Means of Grace as core rhythms
 Core of Scripture and nourishment of God's revealed word
 
 # Mission and Vision Potholes
+Oftentimes the process of setting vision and mission are exciting but fleeting processes undertaken by churches and schools. There is much excitement, time and energy poured into the crafting of a beautiful and evocative mission and vision statement.  Everyone rallies around it and talks about it. The future feels bright, but things tend to end there. After sermon series, celebrations, and the ceremonial changing of letterhead and bulletins, community life slowly slips back into the status quo - like the vicious pull of entropy. 
 
-Oftentimes the process of setting vision and mission are exciting but fleeting processes undertaken by churches and schools. There is much excitement, time and energy poured into the crafting of a beautiful and evocative mission and vision statement.  Everyone rallies around it and talks about it. The future feels bright, but things tend to end there. After sermon series, celebrations, and the ceremonial changing of letterhead and bulletins, community life slowly slips back into the status quo - like the vicious pull of entropy.
-
-By contrast, when we read the history of the church, rapid spreading of the Gospel often happens during times of severe hardship and persecution. For example, during the reformation, God's word spread in a way that was accessible to the average person. This took place even in the face of seemingly unimaginable odds and even wars. Or, during the plague of Cyprian in the mid 200s, the Gospel spread because of the daring care and love of Christians for the sick in the face of a horrible contagious disease. Yet somewhere along the way, the comfortable organizational processes that govern our congregations have lost the depth of conviction and purpose our ancestors in the faith often felt and lived out so freely. None of our ancestors needed a ten or twenty step plan with a committee and timeline to spread the Gospel in surprising and often unpredictable directions under unimaginable circumstances.
+By contrast, when we read the history of the church, rapid spreading of the Gospel often happens during times of severe hardship and persecution. For example, during the reformation, God's word spread in a way that was accessible to the average person. This took place even in the face of seemingly unimaginable odds and even wars. Or, during the plague of Cyprian in the mid 200s, the Gospel spread because of the daring care and love of Christians for the sick in the face of a horrible contagious disease. Yet somewhere along the way, the comfortable organizational processes that govern our congregations have lost the depth of conviction and purpose our ancestors in the faith often felt and lived out so freely. None of our ancestors needed a ten or twenty step plan with a committee and timeline to spread the Gospel in surprising and often unpredictable directions under unimaginable circumstances. 
 
 So why do we feel the need for them today? And why are we so lost without them?
 
 More recent attempts to address the underlying issue of stagnation (which has reared its ugly face in the form of nationally dwindling and dying congregations) tend to go in a few different directions:
-
 - [[Attraction Model]]: churches seek to simply attract people with the best music or programs. This model basically aims to be the best show and marketers in town. Commonly, this produces shallow and surface level communities willing to split apart if a better offer arises.
-- Strictly Liturgical or High church Model: churches return to historical forms of worship and liturgy in the hopes that direct adherence to these historical forms in a kind of copy and paste method will restore a sense of meaning and heritage. Therefore (as it is hoped) leading to the deep conviction of earlier Christians who used those forms. This can be seen in use with very conservative congregations (that usually also have a heavy emphasis on pure doctrine) but also in liberal churches who only have their forms of liturgy with which to hold them together as a group. In either case, liturgy is often expected to “work its magic.” Valuing and learning about our heritage within the church is indeed important, but without deeper pedagogical or holistic considerations it becomes just another bandage to make us feel better about ourselves.
-- Personality Driven Model: churches rally around a particularly strong leader who inspires and grabs peoples attention. These kinds of churches are often highly unified and going in a particular direction until the said leader leaves, retires, or dies leaving the church adrift without their unifying force.
+- Strictly Liturgical or High church Model: churches return to historical forms of worship and liturgy in the hopes that direct adherence to these historical forms in a kind of copy and paste method will restore a sense of meaning and heritage. Therefore (as it is hoped) leading to the deep conviction of earlier Christians who used those forms. This can be seen in use with very conservative congregations (that usually also have a heavy emphasis on pure doctrine) but also in liberal churches who only have their forms of liturgy with which to hold them together as a group. In either case, liturgy is often expected to “work its magic.” Valuing and learning about our heritage within the church is indeed important, but without deeper pedagogical or holistic considerations it becomes just another bandage to make us feel better about ourselves. 
+- Personality Driven Model: churches rally around a particularly strong leader who inspires and grabs peoples attention. These kinds of churches are often highly unified and going in a particular direction until the said leader leaves, retires, or dies leaving the church adrift without their unifying force. 
 - Programs Model: church programs are seen as the way to revitalize a particular area of community life, such as youth, young adult, mercy ministries, etc. If done right, these programs can be very successful, but take a lot of manpower, money, planning, etc. These kinds of resources are not always readily available in many church contexts. Nor do programs stay successful forever. The loss of key staff, change in community circumstances, the passing of time, etc. can take a very successful program and run it into the ground. In addition, a practical outcome of focusing on programs is the tendency for fragmented ministries to develop. The danger of this being that particular parts of ministry end up receiving the lion share of resources while other areas languish.
 - Salvation of Alternative Church Organization Structures: these "new" ways of being organized have also been offered by many authors in many ways as the key to streamline and improve the internal functioning of a congregation. On a logistical level this can indeed be true. But these changes are not the savoir of the church. He already died and now sits in Glory with the Father. Examples of these kinds of structures are: policy based governance, decentralized networks, house churches, missional communities, and many other various approaches to how a church is organizationally set up and governed. Every option come with a vast array of positives and negatives.
 
 An observation concerning all of these proposed remediations is that they are horribly narrow in scope. They single out a particular element in a church's organization with the hopes that it will be the silver bullet to put everything else back on track. They suffer from some major innate restrictions such as:
-
 - Narrow focus and inability to see and start from the whole. Programs fragment ministry. In a world where even the basic family unit is fragmented in so many ways. Why do we willingly contribute to that in the way we structure our community life?
-- Trapped in a mechanistic mentality of ministry. A mechanistic mentality is one in which we are perpetually looking for the right "mechanism" that if set up right and put into action right will make everything work the way we want it.
-  - Related to this is a regular drift into an obsession with efficiency rather than faithfulness.
+- Trapped in a mechanistic mentality of ministry. A mechanistic mentality is one in which we are perpetually looking for the right "mechanism" that if set up right and put into action right will make everything work the way we want it.  
+	-  Related to this is a regular drift into an obsession with efficiency rather than faithfulness.  
 - Many of these solutions are also nonadaptable and context insensitive.
 
 # A Better Way Forward: Creating Spaces for Rhythm
 
 ## Inhabiting Space
-
 [[Sacred Space]]
 [[Pedagogy of Space]]
 
 > [!summary]
-> From Sanchez
->
+> From Sanchez 
+> 
 > Work rest play 
->
+> 
 > Garden mountain playground 
->
+> 
 > Devotional life 
->
+> 
 > Space 
->
+> 
 > Rhythm 
->
+> 
 > Tasks duties
->
+> 
 > One can be Christ-like like Martha without being Christ-focused 
->
+> 
 > Solution is pray before work 
->
+> 
 > Cannot reduce disciplinship to activity but as a receiving from Christ 
->
+> 
 > St basil quiet is the first step of sanctification 
->
+> 
 > A place to receive from God then take the reengagment  of God with you into normal life 
->
+> 
 > Traditional day begins in the evening when the sun goes down. Begin with rest and then work in the morning 
->
+> 
 > Prayer and work basic rhythm from contemplative and active
+
+
 
 ## Forces at Work within a Rhythm
 
@@ -219,9 +216,15 @@ Maybe not totally blow up program paradigm but find how we can develop rhythm in
 
 Main principle is to devise the best possible plan for the project. The project then is carried out and executed according to the plan. The project's success then is judged based on if the plan succeeded or failed. The main goal of project planning is on the front end trying to come up with the best plan for execution.
 
+  
+
 On the fly adjustments do not have a ready place for integration in this model nor is there a set way to process learning between projects. Each project is kind of its own siloed thing that tends to settle on ways of working. Once the way that works is found don’t change it because it’ll mess up the perfect plan.
 
+  
+
 In contrast, the lifecycle of a project in this model is more fluid. A particular goal or vision is laid out and the project can begin execution in smaller cycles.  The idea is that there is no perfect plan but instead doing and experimenting is the way to gain organizational knowledge and experience to improve the next cycle. For example, a project can start with a small pilot evaluation of how the pilot went and lessons learned then fuels the next step maybe an additional pilot in an adjusted direction or scaling up the project towards the final goal. 
+
+  
 
 This approach sees projects as a continuous process of learning and experimenting that should compound over time. This approach expects constant adjustments and improvements.  Self reflection and evaluation is vital to keep a project moving forward.
 
@@ -233,6 +236,8 @@ Stable offering of some sort
 
 Intentional long term focus in an area
 
+  
+
 Cons of program:
 
 Entropy of a program
@@ -240,6 +245,8 @@ Entropy of a program
 Box checking mentality
 
 Rigidity of program structure
+
+  
 
 Pros of project:
 
@@ -249,6 +256,8 @@ Smaller volunteer and leader commitment
 
 Agile and responsive to current situations
 
+  
+
 Cons of projects:
 
 Can become fragmented without a clear direction, vision, and community cooperation
@@ -256,5 +265,7 @@ Can become fragmented without a clear direction, vision, and community cooperati
 ## Vision through Rhythm and Spaces. Carried out through Projects
 
 Using rhythm to help set vision and evaluate priorities 
+
+  
 
 Use projects to implements rhythms and create spaces for community rhythms

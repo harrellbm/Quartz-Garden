@@ -9,13 +9,13 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
----
+
+****
 
 > [!Summary] The Big Idea
-> Collection of notes about songs that are seen in Scripture.
+> Collection of notes about songs that are seen in Scripture. 
 
----
+****
 
 # Specific Examples
-
 [[Nunc Dimittis (Song of Simeon)]]

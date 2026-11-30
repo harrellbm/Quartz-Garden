@@ -7,10 +7,13 @@ tags:
   - 🟡Consideration
 ---
 
-> [!Summary] The Big Idea
+>[!Summary] The Big Idea
 > Need to address the nature and use of time. Time is a gift not a commodity.
 
----
+****
+
+
+
 
 Warning of Jesus about being anxious 
 

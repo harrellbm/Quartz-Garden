@@ -7,24 +7,24 @@ tags:
   - 🟢Conviction
 ---
 
-> [!Summary] The Big Idea
-> Cover Page to Help Organize a Cycle of Study with Classes. See: [[Study With Class - Digging Deeper]] for description of this kind of class.
+>[!Summary] The Big Idea
+> Cover Page to Help Organize a Cycle of Study with Classes. See: [[Study With Class - Digging Deeper]] for description of this kind of class. 
 
----
-
+****
 # Background
-
-Master Cycle: Oratio - Meditatio - Tentatio
+Master Cycle: Oratio - Meditatio - Tentatio 
 Learning Tool Box: Grammar - Logic - Rhetoric - Memory
 
 # Outline
-
 Theological Approach:  from Above  or  from Below?
 
 Anchor:
 
 Shape:
 
-Syntax:
+Syntax: 
 
 Initial Questions:
+
+
+

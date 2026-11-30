@@ -7,10 +7,11 @@ tags:
   - 🙂Agree
 ---
 
+
 > [!Summary] The Big Idea
 > There are any number of concepts or frameworks, or metaphors that can be helpful when thinking of change and how to do it healthily. What follows are a collection of concepts that I have found helpful when thinking about change.
 
----
+****
 
 1. ![[Mission Mindset]]
 2. ![[River of Wellbeing]]

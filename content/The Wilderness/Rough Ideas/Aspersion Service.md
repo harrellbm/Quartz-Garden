@@ -8,8 +8,9 @@ tags:
   - 🥾SpiritualPractices-EmbodiedLiving
 ---
 
----
 
-_**The Big Idea**_: I would love to make it a common practice wherever I go to have baptismal aspersion services.
+****
 
----
+***The Big Idea***: I would love to make it a common practice wherever I go to have baptismal aspersion services. 
+
+****

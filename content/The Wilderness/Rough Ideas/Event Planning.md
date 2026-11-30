@@ -7,13 +7,13 @@ tags:
   - 🙂Agree
 ---
 
-> [!Summary] The Big Idea
-> Event planning is not super natural for me. So here are some basic notes and observations I have gathered from people who are good at it.
 
----
+> [!Summary] The Big Idea
+> Event planning is not super natural for me. So here are some basic notes and observations I have gathered from people who are good at it. 
+
+****
 
 # Flow of Planning
-
 Audience
 
 Numbers

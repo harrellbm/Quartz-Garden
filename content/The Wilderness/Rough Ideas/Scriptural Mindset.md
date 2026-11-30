@@ -8,6 +8,7 @@ tags:
   - 📚Definition
 ---
 
-_**The Big Idea**_: Scripture remains our sure and final foundation of life and practice. All other sources of wisdom must be subservient to God’s pure word. 
 
----
+***The Big Idea***: Scripture remains our sure and final foundation of life and practice. All other sources of wisdom must be subservient to God’s pure word. 
+
+* * *

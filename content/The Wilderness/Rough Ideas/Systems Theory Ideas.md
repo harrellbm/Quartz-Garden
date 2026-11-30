@@ -7,12 +7,13 @@ tags:
   - 😐Neutral
 ---
 
-> [!Summary] The Big Idea
+
+> [!Summary] The Big Idea 
 > Ideas coming out of thinking of organizations and groups using [[Systems Theory]].
 
----
+* * *
 
 [[Recovery after a Disaster]]
 
 - List out the major age groups and what their main needs are
-  - Not used to create programs for that age specifically but can be a tool for understanding if current or proposed events and programs will actually reach specific groups
+	- Not used to create programs for that age specifically but can be a tool for understanding if current or proposed events and programs will actually reach specific groups

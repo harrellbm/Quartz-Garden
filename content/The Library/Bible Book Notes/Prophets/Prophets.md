@@ -8,19 +8,19 @@ tags:
   - 🟡Consideration
 ---
 
----
+
+****
 
 > `Importance`: 10%
 
 > [!Summary] The Big Idea
 > Collected tidbits about the Prophets that is helpful
 
----
+****
 
-# Minor Prophets
-
+# Minor Prophets 
 or the Book of the Twelve
-
+ 
 Link to Blog Post by Pastor Alexs: [zionslopastor](https://zionslopastor.blogspot.com/2023/02/overview-of-bible-minor-prophets.html)
 
 - Pre-Assyrian prophets Jonah, Amos, Hosea, Micah, and Isaiah

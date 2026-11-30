@@ -8,9 +8,9 @@ tags:
   - 📚Definition
 ---
 
+
 > [!Summary] The Big Idea
-> The idea that you can approach a system or society as a whole using layers that proceed from slow moving to fast moving.
->
+> The idea that you can approach a system or society as a whole using layers that proceed from slow moving to fast moving. 
 > - Fast learns, slow remembers.
 > - Fast proposes, slow disposes.
 > - Fast is discontinuous, slow is continuous.
@@ -20,6 +20,6 @@ tags:
 
 ![[pace-layers.avif]]
 
----
+****
 
 Reference: https://sketchplanations.com/pace-layers

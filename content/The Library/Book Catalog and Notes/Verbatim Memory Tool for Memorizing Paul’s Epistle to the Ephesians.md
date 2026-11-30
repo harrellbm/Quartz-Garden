@@ -7,4 +7,5 @@ tags:
   - 📕Book
 ---
 
+
 ![[The Library/Ebooks and Articles/Memory and Remembering/ephesians_verbatim.pdf]]

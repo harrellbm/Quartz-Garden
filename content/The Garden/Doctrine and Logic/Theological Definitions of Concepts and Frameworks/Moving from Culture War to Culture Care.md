@@ -8,14 +8,15 @@ tags:
   - 🟡Consideration
 ---
 
----
+
+****
 
 > [!Summary] The Big Idea
 > I have been interested in the ideas of Makoto Fujimura. He has a new Book on how this works out in Art: [[Art Is]]
 > Definitely something to dig into more at some point.
 
-His Substack: https://substack.com/@iamfujimura?utm\_source=global-search
+His Substack: https://substack.com/@iamfujimura?utm_source=global-search
 
----
+****
 
 ![[The Library/Images/Caught in Culture War.png]]

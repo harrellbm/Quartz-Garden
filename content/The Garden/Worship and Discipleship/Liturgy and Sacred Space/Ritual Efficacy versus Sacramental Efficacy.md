@@ -9,10 +9,11 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
+
 > [!Summary] The Big Idea
 > A useful distinction for keeping liturgical practices where they need to be in our thinking and valuing.
 
----
+****
 
 ## Ritual Efficacy versus Sacramental Efficacy
 

@@ -7,7 +7,7 @@ tags:
   - 📕Book
 ---
 
-Source for the following Graphics:
-![[The Library/Images/ChurchLifeCycle.jpg]]
+ Source for the following Graphics:
+ ![[The Library/Images/ChurchLifeCycle.jpg]]
 
 ![[The Library/Images/Healthy Church Life Cycle.jpeg]]

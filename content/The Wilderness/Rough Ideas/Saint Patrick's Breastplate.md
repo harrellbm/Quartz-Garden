@@ -9,11 +9,12 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
-> [!Summary] The Big Idea
-> One of my favorite trinitarian and baptismal hymns
 
----
+> [!Summary] The Big Idea
+> One of my favorite trinitarian and baptismal hymns 
+
+****
 
 Link to History of it: https://www.hymnologyarchive.com/patricks-hymn
 
-A moving version of it sung: <https://youtu.be/dWdZ13cH5lU?feature=shared>
+A moving version of it sung: [https://youtu.be/dWdZ13cH5lU?feature=shared](https://youtu.be/dWdZ13cH5lU?feature=shared)

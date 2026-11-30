@@ -9,10 +9,11 @@ tags:
   - 📃Epistle
 ---
 
+
 > [!summary] The Big Idea
 > A list of possible subjects to turn into an form.
 
----
+****
 
 Breath prayer practice and history 
 

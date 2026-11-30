@@ -8,10 +8,11 @@ tags:
   - 🟡Consideration
 ---
 
-> [!Summary] The Big Idea
-> Study Guide written by Dr. Lessing from Concordia St. Paul.
 
----
+> [!Summary] The Big Idea
+> Study Guide written by Dr. Lessing from Concordia St. Paul. 
+
+****
 
 <center>Overcoming Life’s Sorrows</center>
 <center>Learning from Jeremiah</center>

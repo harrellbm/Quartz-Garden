@@ -8,19 +8,16 @@ tags:
   - 🟡Consideration
 ---
 
-```
-  #🍽️Community-Mission 
-```
+      #🍽️Community-Mission 
 
----
+****
 
 > [!Summary] The Big Idea
 > This note is a hub for a variety of ideas and concepts surrounding practices that could be applied in a church community setting.
 
----
+* * *
 
 # Ideas
-
 [[Crossroads Art Session]]
 
 [[Year after Highschool Bible college model]]
@@ -29,10 +26,9 @@ tags:
 
 [[Community Walk-in Space]]
 
-[[Five Year Cap Mission Planting]]
+[[Five Year Cap Mission Planting]]  
 
 [[Children Focused Worship Service]]
-
 # Exercises  and Resources
 
 [[Relational Health Framework]]

@@ -7,7 +7,8 @@ tags:
   - 😐Neutral
 ---
 
-> [!Summary] The Big Idea
-> Every theory, software, piece of tech, philosophy, political position, academic framework or tool has an underlying image of what human thriving should look like. And each in there own way push us toward that picture of an idea human life and community knowingly or unknowingly
 
----
+> [!Summary] The Big Idea
+> Every theory, software, piece of tech, philosophy, political position, academic framework or tool has an underlying image of what human thriving should look like. And each in there own way push us toward that picture of an idea human life and community knowingly or unknowingly 
+
+****

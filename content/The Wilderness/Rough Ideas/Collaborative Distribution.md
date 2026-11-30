@@ -8,7 +8,8 @@ tags:
   - 🟡Consideration
 ---
 
+
 > [!NOTE] The Big Idea
 > the concept that ideas should be shared in an open collaborative and transparent environment. Not a ”from me to you” but a ”we together” working on the same problems and similar projects.
 
----
+****

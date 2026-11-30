@@ -9,10 +9,11 @@ tags:
   - 🔗index
 ---
 
-> [!Summary] The Big Idea
-> A Short list of useful key strokes
 
----
+> [!Summary] The Big Idea
+> A Short list of useful key strokes 
+
+****
 
 `Shift + Arrows` - Up and down selects lines of text from the cursor. Left and right selects single characters from the cursor.
 

@@ -7,12 +7,13 @@ tags:
   - 📕Book
 ---
 
+
 > [!cite] Translated Text
 > Philip Melanchthon, “Vom underschied deß alten und Neuwen Testaments,” in Veit Dietrich, _Summaria uber die gantze Biblia des alten und neuen Testaments_ (1567 edition)
->
-> Source Link:  [Part 1](https://open.substack.com/pub/treasuresfromthelutheranchurch/p/on-the-distinction-between-the-old?utm_campaign=post\&utm_medium=email) [Part 2](https://treasuresfromthelutheranchurch.substack.com/p/on-the-distinction-between-the-old-e42?utm_source=publication-search)
+> 
+> Source Link:  [Part 1](https://open.substack.com/pub/treasuresfromthelutheranchurch/p/on-the-distinction-between-the-old?utm_campaign=post&utm_medium=email) [Part 2](https://treasuresfromthelutheranchurch.substack.com/p/on-the-distinction-between-the-old-e42?utm_source=publication-search)
 
----
+****
 
 # On the Distinction between the Old and New Testament
 

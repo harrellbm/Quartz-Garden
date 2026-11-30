@@ -8,10 +8,11 @@ tags:
   - 🟡Consideration
 ---
 
-> [!Summary] The Big Idea
-> How do we read Scripture and let the questions we have pull us along in a healthy way? How can we let Scripture interpret Scripture and seeing the Bible wholistically?
 
----
+> [!Summary] The Big Idea
+> How do we read Scripture and let the questions we have pull us along in a healthy way? How can we let Scripture interpret Scripture and seeing the Bible wholistically? 
+
+****
 
 Seeking answers in the rest of the text and across the bible first and foremost. [[Biblical Themes (Typology)]] is an important way to do that
 

@@ -7,9 +7,9 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
-#✒️Poem
+   #✒️Poem  
 
----
+****
 
 <center>Snap!  The fetters charged to hold firm this world fail – reality is lost in light.</center>
 <center>Eyes see yet closed, or do eyes see at all?  Crisp haze covers all.</center>

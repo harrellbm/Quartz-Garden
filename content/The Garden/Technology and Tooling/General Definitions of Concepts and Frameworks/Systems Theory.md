@@ -7,6 +7,7 @@ tags:
   - 📚Definition
 ---
 
+
 > [!summary] The Big Idea
 > Systems Theory is a way to try and grapple with the complexity of hard to describe areas such as human community and relationships by thinking of things in terms of a system that functions based on the action of various parts.
 

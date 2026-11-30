@@ -7,9 +7,9 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
-#✒️Poem
+   #✒️Poem  
 
----
+****
 
 <center>A story without teeth won't do anything much.</center>
 <center>Just like a knife without an edge,</center>

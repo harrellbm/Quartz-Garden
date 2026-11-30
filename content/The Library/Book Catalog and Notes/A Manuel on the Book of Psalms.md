@@ -7,8 +7,8 @@ tags:
   - 📕Book
 ---
 
-Similar Texts: [[Letter to Marcellinus]], [[Luther's commentary on the first twenty-two Psalms]]
+
+Similar Texts: [[Letter to Marcellinus]], [[Luther's commentary on the first twenty-two Psalms]] 
 
 # Full Text PDF
-
 ![[The Library/Ebooks and Articles/Luther and Reformation/Psalms/367-luther-psalms-cole.pdf]]

@@ -9,8 +9,9 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
-_**Personal Story**_:
-I’m Springfield. A couple of students.
+
+***Personal Story***: 
+I’m Springfield. A couple of students. 
 Story of Confirmands connecting God creating the separation between the waters in Genesis with Moses and the Israelites going through the separated waters of the red sea. Then all the other connections begin to spill out, Elijah, Joshua, all separate waters and walk through.
 
----
+* * *

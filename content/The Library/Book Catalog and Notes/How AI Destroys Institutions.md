@@ -7,9 +7,10 @@ tags:
   - 📕Book
 ---
 
-> [!Summary] The Big Idea
-> An interesting look at how current Generative AI (LLMs etc.) by their core design undermine how institutions function and hold society together.
 
----
+> [!Summary] The Big Idea
+> An interesting look at how current Generative AI (LLMs etc.) by their core design undermine how institutions function and hold society together. 
+
+****
 
 ![[The Library/Ebooks and Articles/Technology and Tools/How AI Destroys Institutions.pdf]]

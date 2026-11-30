@@ -8,13 +8,14 @@ tags:
   - 🟡Consideration
 ---
 
+
 > [!Summary] The Big Idea
-> Starting to consolidate all my book data to obsidian for easier reference and connection.
+> Starting to consolidate all my book data to obsidian for easier reference and connection.  
 
----
+****
 
-how to us bases
+how to us bases 
 https://obsidian.rocks/getting-started-with-obsidian-bases/
 
-A possible set up
+A possible set up 
 https://forum.obsidian.md/t/media-library-with-bases-pretty-properties/103522

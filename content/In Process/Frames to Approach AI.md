@@ -7,12 +7,11 @@ tags:
   - 🟡Consideration
 ---
 
-> [!Summary] The Big Idea
+>[!Summary] The Big Idea
+>
 
----
-
+****
 AI Fulfilling different dreams
-
 - The Industrialist's dream for mass-production
 - The Emotionalist's dream of having an always available me-focused conversation partner
 - The Data Miner's dream of finding new and obscure connections
@@ -26,5 +25,7 @@ Techno-Hedonism 
 Externalization of Learning and memory 
 
 The claustrophobic modern mind - space functions of size of space and time of loop 
+
+  
 
 Substance vs mechanistic perspective

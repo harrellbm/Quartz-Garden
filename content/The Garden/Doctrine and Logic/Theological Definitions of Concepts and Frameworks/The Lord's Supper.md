@@ -9,7 +9,8 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
----
+
+****
 
 > [!Summary] The Big Idea
 > Collected resources around Communion
@@ -18,20 +19,15 @@ Related Notes:
 [[John Chrysostom on the Lord's Supper]]
 [[First Communion]]
 
----
+****
 
-# Connection one:
-
+# Connection one: 
 to Passover, unleavened bread way to remember the rush of leaving. 
-
-# Connection two:
-
+# Connection two: 
 sacrificial system
 
-# Connection three:
-
+# Connection three: 
 meal together, [[Hospitality]]
 
-# Connection four:
-
+# Connection four: 
 real presence physical experience

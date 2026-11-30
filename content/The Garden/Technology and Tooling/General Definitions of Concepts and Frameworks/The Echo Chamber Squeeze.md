@@ -8,9 +8,10 @@ tags:
   - 🙂Agree
 ---
 
-> [!Summary] The Big Idea
-> We don't always think about the bigger trends driving our digital worlds and how that effects us. Here is one that is easy to fall into.
 
----
+> [!Summary] The Big Idea
+> We don't always think about the bigger trends driving our digital worlds and how that effects us. Here is one that is easy to fall into. 
+
+****
 
 ![[The Garden/Technology and Tooling/General Definitions of Concepts and Frameworks/How to Create an Echo Chamber.pdf]]

@@ -7,11 +7,12 @@ tags:
   - 🙂Agree
 ---
 
+
 > [!summary] The Big Idea
 > List of tips and tricks for iPhone automation and shell emulators.
 
----
+* * *
 
-- iSH: full alpine Linux terminal but not super integrated with iOS itself
-- a-shell: not a full Linux run time but has integration with iOS shortcuts and fast run time as well as integrated Python and other languages
+- iSH: full alpine Linux terminal but not super integrated with iOS itself 
+- a-shell: not a full Linux run time but has integration with iOS shortcuts and fast run time as well as integrated Python and other languages 
 - iOS Shortcuts: ability to automate many aspects of apps

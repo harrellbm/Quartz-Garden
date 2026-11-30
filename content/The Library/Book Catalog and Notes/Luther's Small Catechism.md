@@ -7,5 +7,6 @@ tags:
   - 📕Book
 ---
 
-Full text of the Small Catechism for easy reference:
+
+Full text of the Small Catechism for easy reference: 
 ![[The Library/Ebooks and Articles/Luther and Reformation/LutherSmallCatechismSmithEdition.pdf]]

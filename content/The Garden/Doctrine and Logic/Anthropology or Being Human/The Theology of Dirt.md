@@ -10,7 +10,8 @@ tags:
   - 📃Epistle
 ---
 
----
+
+****
 
 > [!summary] The Big Idea
 > The connection between dirt and the human person is deeply meaningful and worth investigating.
@@ -19,7 +20,7 @@ tags:
 > used for OS May 2023
 > Edited and used for LCOS June 2025
 
----
+****
 
 # Remember That You are Dirt... and Breath
 
@@ -37,8 +38,8 @@ Yet dirt is not all negative, the Hebrew verb Yatzar יצר is used to describe 
 
 The interweaving of images and metaphors involving dirt extend far beyond these few examples. I hope that these connections can help open your eyes to the richness of Scripture. Every single image, in every single story, is equally interwoven within the grand narrative of God’s salvation. This overwhelming complexity of beauty is an ever calling invitation. Each of us are called as God’s people to search, learn, memorize, remember, and talk about God’s everlasting word. A lifetime is not nearly enough to exhaust the depths of Scripture.
 
-# Other Dirt connections
 
+# Other Dirt connections 
 Gardener parables 
 
 Dirt with creative word equals human 

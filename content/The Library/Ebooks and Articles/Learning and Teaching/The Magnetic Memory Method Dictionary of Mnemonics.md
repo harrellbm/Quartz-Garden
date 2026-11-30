@@ -328,7 +328,7 @@ Whereas the Method of Loci simulates a walk through a building, the Field System
 
 There have been many field systems throughout the mnemonic literature. In my view, Aristotle was the theoretical founder of the field system. I discuss this theory at length in this video tutorial called Aristotle’s Nuclear Alphabet:
 
-[Aristotle's Nuclear Alphabet & Bi-Directional Memory Palace Mastery | Ancient Memory Techniques - YouTube](https://youtu.be/_3N2i73LKt0?si=l1CS-QXmdQlQAxfE)
+[Aristotle's Nuclear Alphabet & Bi-Directional Memory Palace Mastery \| Ancient Memory Techniques - YouTube](https://youtu.be/_3N2i73LKt0?si=l1CS-QXmdQlQAxfE)
 
 Hugh of St. Victor fully realized the field approach in [The Three Best Memory Aids for Learning History](https://www.cambridge.org/core/books/abs/book-of-memory/appendix-a/18E15AD633962460F55E28CE45ABD357). In this work, Hugh instructs students to construct a mental “Ark” or grid in a few different ways.
 
@@ -515,7 +515,6 @@ Key components of the method include:
 - Recall Rehearsal: A systematic review process designed to move information into long-term memory, distinct from standard rote repetition.
 
 Holistic Philosophy: I regularly frame the method within the wider context of the Ars Combinatoria and the Brunian tradition. And as discussed in [The Victorious Mind](https://www.magneticmemorymethod.com/victorious-mind-audiobook/), I generally teach memory training as a means to improve focus, creativity, and mental health, rather than just a utility for data storage.[![A common approach to the Major Method, using numbers paired with letters.](https://www.magneticmemorymethod.com/wp-content/uploads/2020/09/major-method-mnemonic-devices-683x1024.jpg)](https://www.magneticmemorymethod.com/wp-content/uploads/2020/09/major-method-mnemonic-devices.jpg)
-
 #### _**Major System:**_
 
 Sometimes called the Major Method, the [Major System](https://www.magneticmemorymethod.com/major-system/) is a phonetic number system that converts digits (0-9) into consonant sounds (e.g., 1=T/D, 2=N, 3=M).

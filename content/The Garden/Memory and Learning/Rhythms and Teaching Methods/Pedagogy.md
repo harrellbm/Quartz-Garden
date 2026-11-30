@@ -8,10 +8,11 @@ tags:
   - 📚Definition
 ---
 
+
 > [!info] Definition
-> The art/science of teaching.
+> The art/science of teaching. 
 > Usually used to denote specific methodologies or approaches to teaching.
 
-For example, child led learning in a preschool classroom is an approach that focuses on helping guide the natural exploration process of students.
+For example, child led learning in a preschool classroom is an approach that focuses on helping guide the natural exploration process of students. 
 
----
+* * *

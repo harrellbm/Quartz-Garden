@@ -8,10 +8,11 @@ tags:
   - 🥾SpiritualPractices-EmbodiedLiving
 ---
 
+
 > [!summary] The Big Idea
 > Some collected Ideas and thoughts about writing prayer walk guides
 
----
+****
 
 # Physical Form Factor
 

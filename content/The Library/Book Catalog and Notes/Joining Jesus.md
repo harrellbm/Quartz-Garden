@@ -7,9 +7,10 @@ tags:
   - 📕Book
 ---
 
----
 
-Join Jesus on His mission. Not go on mission for Jesus
+****
+
+Join Jesus on His mission. Not go on mission for Jesus  
 
 We **seek, recognize and respond** to what Jesus is already doing
 

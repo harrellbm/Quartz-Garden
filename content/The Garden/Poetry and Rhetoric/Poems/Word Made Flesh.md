@@ -8,12 +8,13 @@ tags:
   - 🔥Doctrine-Poetry-Story
 ---
 
+
 > [!summary] The Big Idea
 > Unfinished Poem about Jesus the Word of life and His movement through history.
 
----
+****
 
-> [!cite]  _A Reflection on Poetry in Scripture_ - Alabaster Co.
+> [!cite]  *A Reflection on Poetry in Scripture* - Alabaster Co.
 > “The Bible is more than prosaic rituals; it is a love letter, a story of adventure & victory, a multigenre conglomeration that God called “good,” full of mystery, romance, comedy, prophesy, even poetry.”
 
 > [!quote] John 1:1-4

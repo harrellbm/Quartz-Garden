@@ -8,12 +8,13 @@ tags:
   - 🟢Conviction
 ---
 
+
 > [!Summary] The Big Idea
 > This is a collection of important mindsets for a healthy Christian community.
 
 The categories we use to understand our world matter: [[A Categorical Mind]]
 
----
+* * *
 
 - [[Scriptural Mindset]] - Scripture remains our sure and final foundation of life and practice. All other sources of wisdom must be subservient to God’s pure word. 
 
